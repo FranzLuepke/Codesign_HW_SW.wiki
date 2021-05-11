@@ -19,6 +19,3 @@ Welcome to the Codesign_HW_SW wiki!
 * [Verilog assing statement](https://www.chipverify.com/verilog/verilog-assign-statement)
 > ## Embedded Linux
 * [Building embedded Linux for the Terasic DE10-Nano (and other Cyclone V SoC FPGAs)](https://bitlog.it/20170820_building_embedded_linux_for_the_terasic_de10-nano.html)
-> ## Troubleshooting
-* [Can't locate Getopt/Long.pm when generating a Qsys Project](https://community.intel.com/t5/Intel-Quartus-Prime-Software/Can-t-locate-Getopt-Long-pm-when-generating-a-Qsys-Project/m-p/734471)
-* [Does Platform Designer work on Ubuntu 18.04?](https://community.intel.com/t5/FPGA-SoC-And-CPLD-Boards-And/Does-Platform-Designer-work-on-Ubuntu-18-04/td-p/724025)
