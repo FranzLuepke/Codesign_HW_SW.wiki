@@ -5,24 +5,32 @@ The booting process is the sequence that is followed at a system startup when is
 There are different boot stages depending on the board, but the general boot stages are similar between boards. In this section we will analyze the Cyclone V boot flow. In this case, the _boot device_ is an SD card that can be inserted in the development board SD card slot. All these stages occur whenever the system is power up and lead to the FPGA configuration and HPS system startup. 
 
 ## Reset
-It begins when the 
+It begins when the reset state is released (for example at power up) and starts reading the reset exception address where the Boot ROM normally is.
 
 ## Boot ROM
-It starts with the reset vector address in the Boot ROM address space.
+It starts with the reset vector address in the Boot ROM address space. It can't be modified as it a read only memory that is configured by the fabricant.
 
 It is responsible for:
 * Detecting the boot source.
-* Initialize the HPS.
+* Initialize minimal HPS functions.
 * Loading the preloader stage from Flash to OCRAM.
 
-## PreLoader
+## Preloader
+The preloader is the first user defined boot stage. Typical sources include the same flash device that containsthe preloader, a different flash device, or a communication interface such as an EMAC.
+
 
 It is responsible for:
 * Making additional HPS initialization.
 * Start the SDRAM.
-* Loading the next stage.
+* Loading the boot loader stage.
 
-## U-Boot
+## Boot loader
+The boot loader is in charge of loading the operating system and passing the software control to it. The boot loader runs in SDRAM, so is not limited by OCRAM size. It has typical responsibilities that are similar to the Preloader, except it does not need to bring up SDRAM. The Cyclone V uses U-Boot as the boot loader.
+
+### U-Boot
+The U-Boot (Universal Boot Loader) is an open-source, primary boot loader used in embedded devices to package the instructions to boot the device's operating system kernel. It is available for a number of computer architectures, including 68k, ARM, Blackfin, MicroBlaze, MIPS, Nios, SuperH, PPC, RISC-V and x86.
+
+
 
 
 
