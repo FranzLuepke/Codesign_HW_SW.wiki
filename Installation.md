@@ -92,9 +92,11 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
 1. Start an Embedded Command Shell.
 
   `~/intelFPGA/19.1/embedded/embedded_command_shell.sh`
+
 2. Start an Arm DS Shell
 
   `/opt/arm/developmentstudio-2020.1/bin/suite_exec -t "Arm Compiler 5" bash`
+
 3. Run the command
 
   `armds_ide`
@@ -112,6 +114,7 @@ Taken from: [How to Install gdbserver in Ubuntu 18.04](https://www.howtoinstall.
 
 
 ## Installation
+
   `sudo apt update`
 
   `sudo apt install gdbserver`
@@ -120,11 +123,13 @@ Taken from: [How to Install gdbserver in Ubuntu 18.04](https://www.howtoinstall.
 # Control version with git
 
 ## Installation
+
   `sudo apt update`
 
   `sudo apt install git`
 
 ### Check git version
+
   `git --version`
 
 ---
