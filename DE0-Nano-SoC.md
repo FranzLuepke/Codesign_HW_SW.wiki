@@ -1,5 +1,7 @@
 The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumption, low-cost, high-speed and high-bandwidth IC devices integrating an FPGA device with an embedded HPS ARM processor enabling its use in different kinds of projects.
 
+---
+
 # Field Programmable Gate Array (FPGA)
 
 ## Hardware
@@ -14,6 +16,8 @@ The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumptio
 * One Arduino Uno R3 expansion header
 * One 10 pin Analog input expansion header
 * A/D converter, 4 wire SPI interface with FPGA
+
+---
 
 # Hard Processor System (HPS)
 
