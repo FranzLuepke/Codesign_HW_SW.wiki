@@ -1,7 +1,5 @@
-# Installation Guide
-
 [Download Center for FPGAs](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
-> ## Tools
+## Tools
 * Quartus Prime Lite 19.1.0
 * Intel SoC FPGA Embedded Development Suite
 * Arm* Development Studio for Intel® SoC FPGA
@@ -10,25 +8,25 @@
 
 # Quartus Prime Lite 19.1.0
 [Quartus Prime Lite Edition](https://fpgasoftware.intel.com/19.1/?edition=lite&platform=linux&product=modelsim_ae#tabs-2)
-> ## Requirements
+## Requirements
 * Windows or Linux workstation
 * Minimum disk space: At least 36 GB
 * Recommended physical RAM (Cyclone V): 6-8 GB
 
-> ## Files to download
+## Files to download
 1. Choose "Lite" in "Select edition".
 2. Choose "19.1" in "Select release".
 3. Choose "Linux" in "Operating System".
 4. Go to "Individual Files" tab.
 5. Download the following files:
-> > * Quartus Prime (includes Nios II EDS) (1.8 GB)
-> > * ModelSim-Intel FPGA Edition (includes Starter Edition) (998.7 MB)
-> > * Cyclone V device support (1.3 GB)
-> ## Installation
-> > ### Prerrequisites
-> > > `sudo apt install libc6:i386 libncurses5:i386 libxtst6:i386 libxft2:i386 libc6:i386 libncurses5:i386 libstdc++6:i386 libc6-dev-i386 libxft2 lib32ncurses5  libpng16-16 libqt5xml5 liblzma-dev`
+  * Quartus Prime (includes Nios II EDS) (1.8 GB)
+  * ModelSim-Intel FPGA Edition (includes Starter Edition) (998.7 MB)
+  * Cyclone V device support (1.3 GB)
+## Installation
+### Prerrequisites
+  `sudo apt install libc6:i386 libncurses5:i386 libxtst6:i386 libxft2:i386 libc6:i386 libncurses5:i386 libstdc++6:i386 libc6-dev-i386 libxft2 lib32ncurses5  libpng16-16 libqt5xml5 liblzma-dev`
 
-> > > > Taken from [here](https://www.intel.com/content/altera-www/global/en_us/index/support/support-resources/knowledge-base/tools/2019/why-does-my-quartus-prime-18-1-fail-to-run-on-ubuntu-18-04-lts-.html).
+Taken from [here](https://www.intel.com/content/altera-www/global/en_us/index/support/support-resources/knowledge-base/tools/2019/why-does-my-quartus-prime-18-1-fail-to-run-on-ubuntu-18-04-lts-.html).
 
 > > > `sudo apt update`
 
