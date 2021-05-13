@@ -1,5 +1,7 @@
 The Linux kernel is a free and open-source, monolithic, modular, multitasking and Unix-like operating system kernel.
 
+---
+
 # Kernel space and User space
 A module runs in the kernel space and applications run in the user space.
 
