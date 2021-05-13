@@ -69,8 +69,8 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
 4. Download SoC EDS software.
 5. Run the SoCEDSProSetup-19.1.0.240-linux.run file.
 6. When the files has been already downloaded, in the terminal go to the folder containing the file:
-  `chmod +x SoCEDSProSetup-19.1.0.240-linux.run`
-  `./SoCEDSProSetup-19.1.0.240-linux.run`
+   `chmod +x SoCEDSProSetup-19.1.0.240-linux.run`
+   `./SoCEDSProSetup-19.1.0.240-linux.run`
 > IMGS
 
 ---
