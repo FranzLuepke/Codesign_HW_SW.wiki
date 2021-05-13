@@ -16,8 +16,7 @@ It is responsible for:
 * Loading the preloader stage from Flash to OCRAM.
 
 ## Preloader
-The preloader is the first user defined boot stage. Typical sources include the same flash device that containsthe preloader, a different flash device, or a communication interface such as an EMAC.
-
+The preloader is the first user defined boot stage. This stage may load the boot loader (which will load the OS) or a Bare Metal Application.
 
 It is responsible for:
 * Making additional HPS initialization.
@@ -25,18 +24,19 @@ It is responsible for:
 * Loading the boot loader stage.
 
 ## Boot loader
-The boot loader is in charge of loading the operating system and passing the software control to it. The boot loader runs in SDRAM, so is not limited by OCRAM size. It has typical responsibilities that are similar to the Preloader, except it does not need to bring up SDRAM. The Cyclone V uses U-Boot as the boot loader.
+The boot loader is in charge of loading the operating system and passing the software control to it. The boot loader runs in SDRAM, so is not limited by OCRAM size. It has typical responsibilities that are similar to the Preloader, except it does not need to bring up SDRAM. The Cyclone V uses U-Boot as the boot loader. The sources of the boot loader may be the same flash device that contains the preloader, a different flash device, or a communication interface.
 
 ### U-Boot
 The U-Boot (Universal Boot Loader) is an open-source, primary boot loader used in embedded devices to package the instructions to boot the device's operating system kernel. It is available for a number of computer architectures, including 68k, ARM, Blackfin, MicroBlaze, MIPS, Nios, SuperH, PPC, RISC-V and x86.
 
+## Operating System (OS)
+The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS or a kernel OS, as Linux.
 
+### Linux
 
+## Application
 
-
-## Linux
-
-
+### Ubuntu
 
 # Boot Sources
 
