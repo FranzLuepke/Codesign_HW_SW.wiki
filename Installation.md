@@ -31,7 +31,8 @@ Taken from [here](https://www.intel.com/content/altera-www/global/en_us/index/su
   `sudo apt update`
 
 ### Quartus install
-  ./QuartusLiteSetup-19.1.0.670-linux.run
+
+  `./QuartusLiteSetup-19.1.0.670-linux.run`
 
 > IMGS
 
@@ -45,15 +46,20 @@ Taken from [here](https://www.intel.com/content/altera-www/global/en_us/index/su
 4. Sign In
 
 ## Open Quartus with terminal
+
   `~/intelFPGA_lite/19.1/quartus/bin`
+
   `./quartus`
 
 ## USB Blaster/Blaster II
 [Using USB Blaster / USB Blaster II under Linux](https://rocketboards.org/foswiki/Documentation/UsingUSBBlasterUnderLinux)
 ### USB Blaster II
 1. Create file `/etc/udev/rules.d/51-usbblaster.rules` and add the following lines:
+
   `# Intel FPGA Download Cable II`
+
   `SUBSYSTEMS=="usb", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6010", MODE="0666"`
+
   `SUBSYSTEMS=="usb", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6810", MODE="0666"`
 
 Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/content/www/us/en/programmable/documentation/iga1446847781805.html#iga1447182620464)
@@ -73,6 +79,7 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
    `chmod +x SoCEDSProSetup-19.1.0.240-linux.run`
 
    `./SoCEDSProSetup-19.1.0.240-linux.run`
+
 > IMGS
 
 ---
@@ -103,7 +110,6 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
 
 ## Licensing
 [DS-5 Community Edition](https://developer.arm.com/tools-and-software/embedded/legacy-tools/ds-5-development-studio/editions/customized-editions/intel-soc-fpga/community-edition)
-
 
 ---
 # GNU Debugger (remote server)
@@ -141,13 +147,21 @@ Taken from: [How to Install gdbserver in Ubuntu 18.04](https://www.howtoinstall.
 Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
 #### Solution
 * Install the following library:
+
   `sudo apt install libgetopt-simple-perl`
+
 * Go to perl/bin/ directory:
+
   `cd <your-quartus-installation-path>/intelFPGA_lite/19.1/quartus/linux64/perl/bin/`
+
 * Make a copy of perl directory:
+
   `mv perl perl_old`
+
 * Make a link to new install perl:
+
   `ln -s /usr/bin/perl`
+
 * Relaunch Quartus.
 
 #### References
