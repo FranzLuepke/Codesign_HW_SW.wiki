@@ -1,6 +1,8 @@
 # Introduction
 The booting process is the sequence that is followed at a system startup when is turned on. Every system has its own boot flow depending on the hardware, operating system and required configuration. This process can be handle from many different devices called _boot devices_ as will be a hard disk drive, a USB, a CD, or even an SD card.
 
+---
+
 # Cyclone V Boot Flow
 There are different boot stages depending on the board, but the general boot stages are similar between boards. In this section we will analyze the Cyclone V boot flow. In this case, the _boot device_ is an SD card that can be inserted in the development board SD card slot. All these stages occur whenever the system is power up and lead to the FPGA configuration and HPS system startup. 
 
@@ -37,6 +39,8 @@ The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS
 ## Application
 
 ### Ubuntu
+
+---
 
 # Boot Sources
 
