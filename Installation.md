@@ -66,17 +66,12 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
 1. Choose "Standard" in "Select edition".
 2. Choose "19.1" in "Select release".
 3. Choose "Linux" in "Operating System".
-
-> 1. Download SoC EDS software.
-> 2. Run the SoCEDSProSetup-19.1.0.240-linux.run file.
-
-> When the files has been already downloaded, in the terminal go to the folder containing the file:
-
-> > `chmod +x SoCEDSProSetup-19.1.0.240-linux.run`
-
-> > `./SoCEDSProSetup-19.1.0.240-linux.run`
-
-> > IMGS
+4. Download SoC EDS software.
+5. Run the SoCEDSProSetup-19.1.0.240-linux.run file.
+6. When the files has been already downloaded, in the terminal go to the folder containing the file:
+  `chmod +x SoCEDSProSetup-19.1.0.240-linux.run`
+  `./SoCEDSProSetup-19.1.0.240-linux.run`
+> IMGS
 
 ---
 # Arm* Development Studio for Intel® SoC FPGA
@@ -84,12 +79,9 @@ Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/cont
 
 [Arm* Development Studio for Intel® SoC FPGA](https://fpgasoftware.intel.com/armds/2020.0/?platform=linux&download_manager=direct)
 
-> Choose "2020.0" in "Select release"
-
-> Choose "Linux" in "Operating System"
-
-> Download "Arm* DS for Intel® SoC FPGA"
-
+1. Choose "2020.0" in "Select release"
+2. Choose "Linux" in "Operating System"
+3. Download "Arm* DS for Intel® SoC FPGA"
 
 ## Installation
 > IMGS
