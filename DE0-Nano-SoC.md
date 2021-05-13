@@ -21,6 +21,8 @@ The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumptio
 
 # Hard Processor System (HPS)
 
+The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices.
+
 ## Hardware
 * 925 MHz Dual core ARM Cortex A9 processor
 * 1GB DDR3 SDRAM (32-bit data bus)
