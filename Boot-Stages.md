@@ -35,6 +35,7 @@ The U-Boot (Universal Boot Loader) is an open-source, primary boot loader used i
 The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS or a kernel OS, as Linux.
 
 ### Linux
+Linux is an operating system used in many computing devices such as personal computers, servers, smartphones, embedded systems and others. Many reasons are found for using Linux, but from them one of the most important in this guide is Linux’s built-in drivers that support plenty of devices, as the USB and ethernet ports of the development board and allow us to skip writing drivers for these. The developer can use these drivers for the devices and their high-level abstraction layers provided to use the devices.
 
 ## Application
 
