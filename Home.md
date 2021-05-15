@@ -15,9 +15,13 @@ Welcome to the Codesign_HW_SW wiki!
   * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
   * [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
 
+---
+
 # Introduction
 
 
+
+---
 
 # Relevant links
 ## ARM DS
