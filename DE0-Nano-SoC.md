@@ -2,6 +2,10 @@ The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumptio
 
 ![De0-Nano-SoC](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/DE0_Nano_SoC_Front.png)
 
+## DE0-Nano-SoC Block Diagram
+
+![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
+
 ---
 
 # Field Programmable Gate Array (FPGA)
