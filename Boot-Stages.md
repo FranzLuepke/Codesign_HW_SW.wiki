@@ -1,6 +1,8 @@
 # Introduction
 The booting process is the sequence that is followed at a system startup when is turned on. Every system has its own boot flow depending on the hardware, operating system and required configuration. This process can be handle from many different devices called _boot devices_ as will be a hard disk drive, a USB, a CD, or even an SD card.
 
+![BootTimeStagesForLinux](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/BootTimeStagesForLinux.png)
+
 ---
 
 # Cyclone V Boot Flow
