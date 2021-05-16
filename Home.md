@@ -19,7 +19,7 @@ Welcome to the Codesign_HW_SW wiki!
 
 # Introduction
 
-
+This wiki is intended to introduce the concepts related to hardware-software codesign using the DE0-Nano-SoC development Kit and to show a simple methodology to follow in order to implement a basic system that unifies hardware and software. Altough these concepts may be useful for design in different platforms, special focus is given in hardware found on this board.
 
 ---
 
