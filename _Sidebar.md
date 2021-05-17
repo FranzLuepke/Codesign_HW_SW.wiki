@@ -6,6 +6,7 @@
   * [DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/DE0-Nano-SoC)
   * [Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Device-Tree)
   * [Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Linux-Kernel)
+  * [Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Platform-Designer-(formerly-Qsys))
 * [Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Methodology)
   * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
   * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
