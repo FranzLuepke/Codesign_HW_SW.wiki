@@ -4,7 +4,7 @@
   * [Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Boot-Stages)
   * [DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/DE0-Nano-SoC)
   * [Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Platform-Designer-(formerly-Qsys))
-  * [Buses and Bridges](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Buses-and-Bridges)
+  * [Standard Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Standard-Interfaces)
   * [Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Device-Tree)
   * [Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Linux-Kernel)
 * [Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Methodology)
