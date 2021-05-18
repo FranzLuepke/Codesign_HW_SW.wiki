@@ -1,3 +1,10 @@
+The Standard Interfaces are used in components to interface with Platform Designer interconnect. 
+
+Platform Designer supports the following standard interfaces:
+* Avalon Memory-Mapped (Avalon-MM)
+* Avalon Streaming Interface (Avalon-ST)
+* Arm Advanced Microcontroller Bus Architecture Advanced eXtensible Interface (Arm AMBA AXI)
+
 # Bus
 
 # Bridge
