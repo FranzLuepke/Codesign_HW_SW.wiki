@@ -11,3 +11,4 @@ Platform Designer is a tool found in Quartus that automatically creates logic in
 3. Go to _Tools_ > _Platform Designer_.
 4. When the File Chooser appears select the .qsys file.
 
+![Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/QSYS.png)
