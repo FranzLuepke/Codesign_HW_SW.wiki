@@ -11,4 +11,34 @@ Platform Designer is a tool found in Quartus that automatically creates logic in
 3. Go to _Tools_ > _Platform Designer_.
 4. When the File Chooser appears select the .qsys file.
 
-![Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/QSYS.png)
+# Platform Designer Interface
+![Platform Designer Interface](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/QSYS.png)
+
+## System Contents
+
+This is where the IP components are placed and connected.
+This tab allows to:
+  * See and organize system components.
+  * Connect the signals of the components.
+  * Export signals as Conduits.
+  * See and modify base addresses.
+  * Connect and control interrupt signals.
+
+## Messages
+
+This tab shows info, errors and warning refering to the .qsys file.
+
+## IP Components
+
+Here it is possible to:
+  * Search for IP components.
+  * Add new components.
+  * Edit existing components.
+  * Remove components.
+
+  The following link leads to more information about the creation of IP components:
+    [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
+
+## Hierarchy
+
+This tab allows for a hierarchical view od the components, signals and connections in the system.
