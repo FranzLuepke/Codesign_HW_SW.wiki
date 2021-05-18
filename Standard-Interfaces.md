@@ -5,6 +5,8 @@ Platform Designer supports the following standard interfaces:
 * Avalon Streaming Interface (Avalon-ST)
 * Arm Advanced Microcontroller Bus Architecture Advanced eXtensible Interface (Arm AMBA AXI)
 
+** Although Platform designer allows for 3 different standard interfaces, only Arm AMBA AXI interface will be explained in this guide.
+
 # Required signals
 
 ## Clock
