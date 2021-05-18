@@ -16,7 +16,7 @@ Is a single signal used to restart the component's function. It is also essentia
 # Optional signals
 
 ## Interrupt Signals
-This signal is used to handle important events. There are sender (output) and receiver (input) interrupt interfaces. The first one is a single signal and comes from an slave to indicated the need of an interruption in order to handle a service, while the receiver interface is a 1-32 bits signal, where each bit is a single separate interrupt signal.
+This signal is used to handle important events. There are sender (output) and receiver (input) interrupt interfaces. The first one is a single signal and comes from an slave to indicated the need of an interruption in order to handle a service, while the receiver interface is a 1-32 bits signal, where each bit is a single separate interrupt signal. The interrupts have a priority that is specified in Platform Designer when connecting the components, been 0 the highest priority.
 
 
 ## Reset_req
