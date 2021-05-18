@@ -11,7 +11,7 @@ Platform Designer supports the following standard interfaces:
 
 ## Advanced eXtensible Interface (AXI) Bridge
 
-The HPS has the following bridges:
+The DE0-Nano SoC HPS has the following bridges:
 
 * HPS-FPGA Bridge.
 * Lightweight HPS-FPGA Bridge.
