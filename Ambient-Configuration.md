@@ -23,6 +23,7 @@ gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf
 
 ## Linux Kernel
 
+Linux 4.9.78-ltsi
 
 ## Root File System (rootfs)
 Ubuntu was chosen as the Root File System to work with, although other options as Angstrom.
