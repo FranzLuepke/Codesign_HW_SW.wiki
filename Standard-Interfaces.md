@@ -11,7 +11,16 @@ Platform Designer supports the following standard interfaces:
 Is a single signal that is used to synchronize one or more interfaces in a component. It is one of the most important signal as every interface needs it. This signal can be an input, if it comes from a clock generator, or an ouput if the component generates a signal clock (for example a prescaler or a PLL).
 
 ## Reset
-Is a single signal used to restart the component's function. It is also essential to have it in every component. This signal can be active low or active high, indicating that the reset works with a logical 0 or a logical one. It can be an input or an output, and it can also come with another single signal usually called _reset_req_, which is works like a pre reset indicator useful to protect against asynchronous inputs.
+Is a single signal used to restart the component's function. It is also essential to have it in every component. This signal can be active low or active high, indicating that the reset works with a logical 0 or a logical 1, and It can be an input or an output.
+
+# Optional signals
+
+## Interrupt Signals
+This signal is used to handle important events. There are sender (output) and receiver (input) interrupt interfaces. The first one is a single signal and comes from an slave to indicated the need of an interruption in order to handle a service, while the receiver interface is a 1-32 bits signal, where each bit is a single separate interrupt signal.
+
+
+## Reset_req
+Is a single signal that may come with the *reset* signal and works like a pre reset indicator useful to protect against asynchronous inputs. It can also be used as an input or an output.
 
 
 # Bus
