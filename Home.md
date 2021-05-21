@@ -24,6 +24,14 @@ This wiki is intended to introduce the concepts related to hardware-software cod
 
 
 IMPORTANT DIAGRAM
+
+## Steps to integrate hardware module into software
+1. Create IP component. (tcl file and source v file)
+2. Connect new IP component to hardware modules and modify source v file.
+3. Run tcl scripts and synthetize files.
+4. Write userspace and kernelspace apps.
+5. Run tests.
+
 ---
 
 # Relevant links
