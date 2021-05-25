@@ -4,7 +4,7 @@ To be able to communicate with the IP components created in Platform Designer fr
 
 ## Makefile
 
-`
+```Makefile
 KDIR ?= <linux-kernel-path>/socfpga-kernel-dev/KERNEL
 
 default:
@@ -15,11 +15,13 @@ clean:
 
 help:
 	$(MAKE) -C $(KDIR) ARCH=arm M=$(CURDIR) help
-`
+```
 
 ## Kbuild
 
-`obj-m := custom_leds.o`
+```Makefile
+obj-m := custom_leds.o
+```
 
 ## Driver file (C code)
 
@@ -38,10 +40,10 @@ Your driver.
 # Cross compile
 
 # Binary Toolchain
-`export CROSS_COMPILE=<Linaro-binary-toolchain-path>/gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-`
 
-`make`
-
-`make clean`
-
-`make install`
+```bash
+export CROSS_COMPILE=<Linaro-binary-toolchain-path>/gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-
+make
+make clean
+make install
+```
