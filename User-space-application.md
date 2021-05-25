@@ -35,7 +35,7 @@ Is the system of memory allocation used to run applications.
 
 To make a user space application that interacts with an IP component the following code sections must be taken into consideration:
 
-* Including important Libraries
+1. Including important Libraries
 
 `#include <stdio.h>`
 
@@ -51,16 +51,22 @@ To make a user space application that interacts with an IP component the followi
 
 `#include <sys/mman.h>`
 
-### Lighweight bridge memory base address and span
+2. Define Lighweight bridge memory base address and span
 
 `#define HPS_TO_FPGA_LW_BASE 0xFF200000`
 
 `#define HPS_TO_FPGA_LW_SPAN 0x0020000`
 
-### Use the `open` command from _fcntl.h_ header file
+3. Use the `open` command from _fcntl.h_ header file
 
 `devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);`
 
-### 
+4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module
 
-`lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE);`
+`lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE);
+if(lw_bridge_map == MAP_FAILED)
+{
+	perror("devmem mmap");
+	close(devmem_fd);
+	exit(EXIT_FAILURE);
+}`
