@@ -3,6 +3,9 @@ Is the system of memory allocation used to run applications.
 # Understanding user space
 
 
+
+***
+
 # Memory mapping
 
 ## HPS header file
@@ -25,7 +28,10 @@ Is the system of memory allocation used to run applications.
 
 `sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.h --module hps_0`
 
-## User space app creation
+
+***
+
+# User space app creation
 
 To make a user space application that interacts with an IP component the following code sections must be taken into consideration:
 
