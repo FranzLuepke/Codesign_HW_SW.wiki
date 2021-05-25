@@ -40,6 +40,35 @@ sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.
 
 # User space app creation
 
+## Making Makefile
+
+```Makefil
+COMPONENT = <IP-component-name>
+TARGET = devmem_$(COMPONENT)
+
+CFLAGS = -static -g -Wall -std=gnu99
+LDFLAGS = -g -Wall
+CC = $(CROSS_COMPILE)gcc
+ARCH = arm
+HOST = 192.168.1.108
+
+build: $(TARGET)
+$(TARGET): $(TARGET).o
+	$(CC) $(LDFLAGS) $^ -o $@
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY: clean
+clean:
+	rm -f $(TARGET) *.a *.o *.~
+
+install: $(TARGET)
+	scp $(TARGET) root@${HOST}:/root/$(COMPONENT)
+```
+
+## Making C source file
+
 To make a user space application that interacts with an IP component the following code sections must be taken into consideration:
 
 1. Including important Libraries
