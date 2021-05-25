@@ -50,7 +50,7 @@ CFLAGS = -static -g -Wall -std=gnu99
 LDFLAGS = -g -Wall
 CC = $(CROSS_COMPILE)gcc
 ARCH = arm
-HOST = 192.168.1.108
+HOST = <DE0-Nano-SoC-IP-address>
 
 build: $(TARGET)
 $(TARGET): $(TARGET).o
