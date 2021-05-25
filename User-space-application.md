@@ -63,10 +63,10 @@ To make a user space application that interacts with an IP component the followi
 
 4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module
 
-`lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE);
-if(lw_bridge_map == MAP_FAILED)
-{
-	perror("devmem mmap");
-	close(devmem_fd);
-	exit(EXIT_FAILURE);
+`lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE); 
+if(lw_bridge_map == MAP_FAILED) 
+{ 
+	perror("devmem mmap"); 
+	close(devmem_fd); 
+	exit(EXIT_FAILURE); 
 }`
