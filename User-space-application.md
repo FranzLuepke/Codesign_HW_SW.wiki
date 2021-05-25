@@ -56,13 +56,19 @@ To make a user space application that interacts with an IP component the followi
 
 2. Define Lighweight bridge memory base address and span
 
-`#define HPS_TO_FPGA_LW_BASE 0xFF200000`
+```C
+#define HPS_TO_FPGA_LW_BASE 0xFF200000
+```
 
-`#define HPS_TO_FPGA_LW_SPAN 0x0020000`
+```C
+#define HPS_TO_FPGA_LW_SPAN 0x0020000
+```
 
 3. Use the `open` command from _fcntl.h_ header file
 
-`devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);`
+```C
+devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);
+```
 
 4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module
 
