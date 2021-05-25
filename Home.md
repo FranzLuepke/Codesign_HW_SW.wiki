@@ -12,8 +12,8 @@ Welcome to the Codesign_HW_SW wiki!
   * [Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Device-Tree)
   * [Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Linux-Kernel)
 * [Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Methodology)
-  * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
   * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
+  * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
   * [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
 
 ---
