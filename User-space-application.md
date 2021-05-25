@@ -15,7 +15,7 @@ Is the system of memory allocation used to run applications.
 1. Start an Embedded Command Shell
 
 ```bash
-`~/intelFPGA/19.1/embedded/embedded_command_shell.sh`
+~/intelFPGA/19.1/embedded/embedded_command_shell.sh
 ```
 
 2. Add _sopc_builder_ binary files to the _PATH_ environment variable
