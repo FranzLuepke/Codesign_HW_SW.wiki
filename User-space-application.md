@@ -45,14 +45,13 @@ sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.
 #define ONCHIP_MEMORY2_0_COMPONENT_TYPE altera_avalon_onchip_memory2
 #define ONCHIP_MEMORY2_0_COMPONENT_NAME onchip_memory2_0
 ...
-#define CUSTOM_COMPONENT_COMPONENT_TYPE custom_component
-#define CUSTOM_COMPONENT_COMPONENT_NAME custom_component_0
-#define CUSTOM_COMPONENT_BASE 0x10000
-#define CUSTOM_COMPONENT_SPAN 8
-#define CUSTOM_COMPONENT_END 0x10008
+#define CUSTOM_COMPONENT_0_COMPONENT_TYPE custom_component
+#define CUSTOM_COMPONENT_0_COMPONENT_NAME custom_component_0
+#define CUSTOM_COMPONENT_0_BASE 0x10000
+#define CUSTOM_COMPONENT_0_SPAN 8
+#define CUSTOM_COMPONENT_0_END 0x10008
 ...
 ```
-
 
 ***
 
@@ -108,7 +107,13 @@ To make a user space application that interacts with an IP component the followi
 #define HPS_TO_FPGA_LW_SPAN 0x0020000
 ```
 
-3. Use the `open` command from _fcntl.h_ header file to call the `/dev/mem` device and be sure it opens by assuring a major number greater than 0 is given
+3. Create neccessary variable, for example an int variable to save a read value
+
+```C
+int custom_component_0_value = 0;
+```
+
+4. Use the `open` command from _fcntl.h_ header file to call the `/dev/mem` device and be sure it opens by assuring a major number greater than 0 is given
 
 ```C
 devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);
@@ -119,7 +124,7 @@ if(devmem_fd < 0)
 }
 ```
 
-4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module and be sure it doesn't fail
+5. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module and be sure it doesn't fail
 
 ```C
 lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE); 
@@ -130,8 +135,42 @@ if(lw_bridge_map == MAP_FAILED)
 	exit(EXIT_FAILURE); 
 }
 ```
-5. Map the custom module with its corresponding offset from the Lightweight bridge base address
+6. Map the custom module with its corresponding offset from the Lightweight bridge base address
 
 ```C
 custom_component_map = (uint32_t*)(lw_bridge_map + CUSTOM_COMPONENT_0_BASE);
+```
+
+7. Perform write or read operations on the `custom_component_map`
+
+* Read from the `custom_component_map` memory address, for example in the address 0
+
+```C
+custom_component_0_value = (int) custom_component_map[0];
+```
+
+* Write to the `custom_component_map` memory address, for example a `0xFF`
+
+```C
+*custom_component_map = 0xFF;
+```
+
+
+8. Unmap `lw_bridge_map`
+
+```C
+result = munmap(lw_bridge_map, HPS_TO_FPGA_LW_SPAN); 
+if(result < 0)
+{
+	perror("devmem munmap");
+	close(devmem_fd);
+	exit(EXIT_FAILURE);
+}
+```
+
+9. Close the file descriptor from the `/dev/mem` device and exit user space app
+
+```C
+close(devmem_fd);
+exit(EXIT_SUCCESS);
 ```
