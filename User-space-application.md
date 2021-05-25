@@ -30,11 +30,29 @@ export PATH=$PATH:~/intelFPGA_lite/19.1/quartus/sopc_builder/bin
 cd ~/Codesign_HW_SW/software/userspace
 ```
 
-* Run the `sopc-create-header-files` command with the following arguments
+4. Run the `sopc-create-header-files` command with the following arguments
 
 ```bash
 sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.h --module hps_0
 ```
+
+5. A file name `hps_0.h` must have been created in the _userspace_ folderm the file should look something like this
+
+```C
+#ifndef _ALTERA_HPS_0_H_
+#define _ALTERA_HPS_0_H_
+...
+#define ONCHIP_MEMORY2_0_COMPONENT_TYPE altera_avalon_onchip_memory2
+#define ONCHIP_MEMORY2_0_COMPONENT_NAME onchip_memory2_0
+...
+#define CUSTOM_COMPONENT_COMPONENT_TYPE custom_component
+#define CUSTOM_COMPONENT_COMPONENT_NAME custom_component_0
+#define CUSTOM_COMPONENT_BASE 0x10000
+#define CUSTOM_COMPONENT_SPAN 8
+#define CUSTOM_COMPONENT_END 0x10008
+...
+```
+
 
 ***
 
@@ -87,9 +105,6 @@ To make a user space application that interacts with an IP component the followi
 
 ```C
 #define HPS_TO_FPGA_LW_BASE 0xFF200000
-```
-
-```C
 #define HPS_TO_FPGA_LW_SPAN 0x0020000
 ```
 
@@ -104,7 +119,7 @@ if(devmem_fd < 0)
 }
 ```
 
-4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module
+4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module and be sure it doesn't fail
 
 ```C
 lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE); 
@@ -114,4 +129,9 @@ if(lw_bridge_map == MAP_FAILED)
 	close(devmem_fd); 
 	exit(EXIT_FAILURE); 
 }
+```
+5. Map the custom module with its corresponding offset from the Lightweight bridge base address
+
+```C
+custom_component_map = (uint32_t*)(lw_bridge_map + CUSTOM_COMPONENT_0_BASE);
 ```
