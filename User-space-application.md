@@ -93,10 +93,15 @@ To make a user space application that interacts with an IP component the followi
 #define HPS_TO_FPGA_LW_SPAN 0x0020000
 ```
 
-3. Use the `open` command from _fcntl.h_ header file
+3. Use the `open` command from _fcntl.h_ header file to call the `/dev/mem` device and be sure it opens by assuring a major number greater than 0 is given
 
 ```C
 devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);
+if(devmem_fd < 0)
+{
+	perror("devmem open");
+	exit(EXIT_FAILURE);
+}
 ```
 
 4. Map the entire address space of the Lightweight bridge with `mmap()` to use access later with the custom module
