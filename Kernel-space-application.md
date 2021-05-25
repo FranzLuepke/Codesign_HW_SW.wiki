@@ -3,7 +3,7 @@ To be able to communicate with the IP components created in Platform Designer fr
 
 ***
 
-# Files
+# Kernel space app creation
 
 ## Makefile
 
