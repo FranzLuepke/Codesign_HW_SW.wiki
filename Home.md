@@ -14,7 +14,9 @@ Welcome to the Codesign_HW_SW wiki!
 * [Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Methodology)
   * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
   * [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
-  * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
+  * [Software Applications](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Software-Applications)
+    * [User space application](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/User-space-application)
+    * [Kernel space application](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Kernel-space-application)
 * [FAQ](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/FAQ)
 
 ---
