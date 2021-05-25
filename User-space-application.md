@@ -20,16 +20,21 @@ Is the system of memory allocation used to run applications.
 
 2. Add _sopc_builder_ binary files to the _PATH_ environment variable
 
-`export PATH=$PATH:~/intelFPGA_lite/19.1/quartus/sopc_builder/bin`
+```bash
+export PATH=$PATH:~/intelFPGA_lite/19.1/quartus/sopc_builder/bin
+```
 
 3. Go to _userspace_ folder in the project folders
 
-`cd ~/Codesign_HW_SW/software/userspace`
+```bash
+cd ~/Codesign_HW_SW/software/userspace
+```
 
 * Run the `sopc-create-header-files` command with the following arguments
 
-`sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.h --module hps_0`
-
+```bash
+sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.h --module hps_0
+```
 
 ***
 
@@ -39,19 +44,15 @@ To make a user space application that interacts with an IP component the followi
 
 1. Including important Libraries
 
-`#include <stdio.h>`
-
-`#include <fcntl.h>`
-
-`#include <stdlib.h>`
-
-`#include <unistd.h>`
-
-`#include <error.h>`
-
-`#include <stdint.h>`
-
-`#include <sys/mman.h>`
+```C
+#include <stdio.h>
+#include <fcntl.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <error.h>
+#include <stdint.h>
+#include <sys/mman.h>
+```
 
 2. Define Lighweight bridge memory base address and span
 
