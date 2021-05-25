@@ -9,17 +9,19 @@ Is the system of memory allocation used to run applications.
 
 ### Creating hps_0.h
 
+1. Start an Embedded Command Shell
+
 `~/intelFPGA/19.1/embedded/embedded_command_shell.sh`
 
-* Add _sopc_builder_ binary files to the _PATH_
+2. Add _sopc_builder_ binary files to the _PATH_ environment variable
 
 `export PATH=$PATH:~/intelFPGA_lite/19.1/quartus/sopc_builder/bin`
 
-* Go to the user space folder
+3. Go to _userspace_ folder in the project folders
 
-`cd <path-to-codesign-project>/Codesign_HW_SW/software/userspace`
+`cd ~/Codesign_HW_SW/software/userspace`
 
-* Run the _sopc-create-header-files_ command with the following arguments
+* Run the `sopc-create-header-files` command with the following arguments
 
 `sopc-create-header-files ../../Quartus_Files/soc_system.sopcinfo --single hps_0.h --module hps_0`
 
@@ -50,7 +52,6 @@ To make a user space application that interacts with an IP component the followi
 `#define HPS_TO_FPGA_LW_SPAN 0x0020000`
 
 ### Use the `open` command from _fcntl.h_ header file
-
 
 `devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);`
 
