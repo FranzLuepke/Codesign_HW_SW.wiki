@@ -9,6 +9,6 @@
   * [Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Linux-Kernel)
 * [Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Methodology)
   * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
-  * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
   * [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
+  * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
 * [FAQ](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/FAQ)
