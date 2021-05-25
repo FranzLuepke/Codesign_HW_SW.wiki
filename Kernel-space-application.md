@@ -27,7 +27,7 @@ obj-m := custom_leds.o
 
 Your driver.
 
-`
+```C
 // Linux imports
 // Prototypes
 // Structs
@@ -35,7 +35,7 @@ Your driver.
 // Functions
 // module_init and module_exit calls
 // Information about kernel module
-`
+```
 
 # Cross compile
 
