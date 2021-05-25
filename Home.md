@@ -15,6 +15,7 @@ Welcome to the Codesign_HW_SW wiki!
   * [Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Ambient-Configuration)
   * [IP components creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/IP-components-creation)
   * [Driver Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Driver-Creation)
+* [FAQ](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/FAQ)
 
 ---
 
