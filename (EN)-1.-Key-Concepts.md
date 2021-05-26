@@ -27,6 +27,6 @@ The Standard Interfaces are used in components to interface with Platform Design
 The device tree is a data structure that describes the hardware components of a system in order for the operating system's kernel to get to know, use and manage them. Among this includes the CPUs, memories, buses and peripherals.
 
 ***
-# [(EN) 1.6 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-components)
+# [1.6 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-components)
 
 An IP component is a custom user-defined hardware design block that is intended to be add to Platform Designer system.
