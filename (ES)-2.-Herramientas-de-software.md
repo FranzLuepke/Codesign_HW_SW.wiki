@@ -18,22 +18,31 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
   * **Solución**
 
     Ingrese los siguiente comandos en el terminal de Linux:
+
     * Instale la librería de Perl.
+
       ```bash
       sudo apt install libgetopt-simple-perl
       ```
+
     * Vaya al directorio _perl/bin/_ (Asumiendo que se instaló Quartus en el directorio por defecto).
+
       ```bash
       cd ~/intelFPGA_lite/19.1/quartus/linux64/perl/bin/
       ```
+
     * Por seguridad, haga una copia del archivo _perl_.
+
       ```bash
       mv perl perl_old
       ```
+
     * Haga un link a la nueva instalación de _perl_.
+
       ```bash
       ln -s /usr/bin/perl
       ```
+
     * Vuelva a correr Quartus.
 
 ***
