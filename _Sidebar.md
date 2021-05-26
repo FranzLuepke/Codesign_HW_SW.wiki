@@ -6,7 +6,7 @@
   * [1.4 Standard Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.4-Standard-Interfaces)
   * [1.5 Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.5-Device-Tree)
   * [1.6 Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.6-Linux-Kernel)
-  * [1.7 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Intellectual-Property-%28IP%29-components/_edit)
+  * [1.7 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.7-Intellectual-Property-(IP)-components)
 * [2. Installation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/2.-Installation)
 * [3. Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.-Methodology)
   * [3.1 Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.1-Ambient-Configuration)
