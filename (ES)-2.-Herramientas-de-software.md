@@ -49,7 +49,6 @@ Solución tomada de [este link](http://www.armadeus.org/wiki/index.php?title=Qua
 ***
 
 # Enlaces
-
 ## Quartus
 * [Using USB Blaster / USB Blaster II under Linux](https://rocketboards.org/foswiki/Documentation/UsingUSBBlasterUnderLinux)
 ## Verilog
