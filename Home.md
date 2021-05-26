@@ -24,7 +24,7 @@
     * [3.2.3 Descripción de hardware de componentes IP personalizados](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.3-Descripción-de-hardware-de-componentes-IP-personalizados)
   * [3.3 Aplicaciones software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3-Aplicaciones-de-software)
     * [3.3.1 Aplicaciones de espacio de usuario (User space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.1-Aplicaciones-de.espacio-de-usuario-(User-space))
-    * [3.3.2 Aplicaciones de espacio de usuario (Kernel space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.2-Aplicaciones-de-espacio-de-usuario-(Kernel-space))
+    * [3.3.2 Aplicaciones de espacio de kernel (Kernel space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.2-Aplicaciones-de-espacio-de-kernel-(Kernel-space))
 * [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
 
