@@ -4,8 +4,8 @@ Guía en español
 
 [Inicio](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio)
 * [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
+  * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-DE0-Nano-SoC)
   * [1.1 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-Proceso-de-arranque)
-  * [1.2 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-DE0-Nano-SoC)
   * [1.3 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Platform-Designer-(anteriormente-Qsys))
   * [1.4 Interfaces estándar](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.4-Interfaces-estándar)
   * [1.5 Árbol de dispositivos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.5-Árbol-de-dispositivos)
