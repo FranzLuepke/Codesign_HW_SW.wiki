@@ -2,7 +2,7 @@ The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumptio
 
 ![De0-Nano-SoC](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/DE0_Nano_SoC_Front.png)
 
-To know more about the **DE0-Nano-SoC Development Kit** you can read the [DE0-Nano-SoC User Manual](https://www.terasic.com.tw/attachment/archive/941/DE0-Nano-SoC_User_manual.pdf). It is important to read this manual if you are not familiar with the board. Several things would not be explained in this manual, as it requires to much text that is already correctly written by it's fabrication. Explanations about this board in this guide are just to give a general idea.
+To know more about the **DE0-Nano-SoC Development Kit** you can read the [DE0-Nano-SoC User Manual](https://www.terasic.com.tw/attachment/archive/941/DE0-Nano-SoC_User_manual.pdf). It is important to read this manual if you are not familiar with the board. Several things would not be explained in this manual, as it requires to much text that is already correctly written by its manufacturer. Explanations about this board in this guide are just to give a very general idea of its capabilities.
 
 ## DE0-Nano-SoC Block Diagram
 
