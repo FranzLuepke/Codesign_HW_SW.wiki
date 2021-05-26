@@ -15,6 +15,7 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
   * **Error**
 
     Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
+
   * **Solución**
 
     Ingrese los siguiente comandos en el terminal de Linux:
