@@ -43,7 +43,7 @@ Linux is an operating system used in many computing devices such as personal com
 
 ## Application
 
-### Ubuntu 18.04
+### Ubuntu 18.04 LTS
 
 ---
 
