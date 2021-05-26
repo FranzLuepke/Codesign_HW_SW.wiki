@@ -11,6 +11,6 @@ Platform Designer comes with an IP catalog which is also able of generating new 
 
 ***
 
-# Hardware Description of Custom IP Componentes
+# Hardware Description of Custom IP Components
 
 Managing the custom IP Component functionality is done by describing it using a hardware description language (HDL) such as Verilog, VHDL oy SystemVerilog.
