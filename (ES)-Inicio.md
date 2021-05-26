@@ -2,7 +2,7 @@
 
 Este wiki introduce los conceptos relacionados al codiseño hardware-software usando el kit de desarrollo DE0-Nano-SoC y mostrar una metodología sencilla para seguir para implementar el sistema básico que unifica el hardware y el software. Aunque estos conceptos pueden ser de utilidad para el diseño en otras plataformas, el foco principal es el hardware encontrado en esta tarjeta.
 
-DIAGRAMA
+> DIAGRAMA
 
 ## Pasos para integrar el módulo de hardware module al software
 1. Crear componente IP (Archivo tcl y archivo fuente v).
