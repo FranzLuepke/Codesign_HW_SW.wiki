@@ -12,6 +12,8 @@
   * [3.1 Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.1-Ambient-Configuration)
   * [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2-Hardware-Configuration-and-Synthetization)
     * [3.2.1 Custom IP Component Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2.1-Custom-IP-Component-Creation)
+    * [3.2.2 Platform Designer System Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2.2-Platform-Designer-System-Configuration)
+    * [3.2.3 Hardware Description of Custom IP Components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2.3-Hardware-Description-of-Custom-IP-Components)
   * [3.3 Software Applications](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.3-Software-Applications)
     * [3.3.1 User space application](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.3.1-User-space-application)
     * [3.3.2 Kernel space application](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.3.2-Kernel-space-application)
