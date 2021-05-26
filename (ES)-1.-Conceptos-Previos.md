@@ -4,30 +4,30 @@ The booting process is the sequence that is followed at a system startup when is
 
 ---
 
-# [1.2 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.2-DE0-Nano-SoC)
+# [1.2 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-DE0-Nano-SoC)
 
 The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumption, low-cost, high-speed and high-bandwidth IC devices integrating an FPGA device with an embedded HPS ARM processor enabling its use in different kinds of projects.
 
 ---
 
-# [1.3 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.3-Platform-Designer-(formerly-Qsys))
+# [1.3 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/
 
 Platform Designer is a tool found in Quartus that automatically creates logic interconnection to intellectual property (IP) components and to subsystems. It's a great tool in saving time and effort while designing.
 
 ---
 
-# [1.4 Standard Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.4-Standard-Interfaces)
+# [1.4 Interfaces estándar](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.4-Interfaces-estándar)
 
 The Standard Interfaces are used in components to interface with Platform Designer interconnect.
 
 ---
 
-# [1.5 Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.5-Device-Tree)
+# [1.5 Árbol de dispositivos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.5-Árbol-de-dispositivos)
 
 The device tree is a data structure that describes the hardware components of a system in order for the operating system's kernel to get to know, use and manage them. Among this includes the CPUs, memories, buses and peripherals.
 
 ---
 
-# [1.6 Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.6-Linux-Kernel)
+# [1.6 Kernel de Linux](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Kernel-de-Linux)
 
 The Linux kernel is a free and open-source, monolithic, modular, multitasking and Unix-like operating system kernel.
