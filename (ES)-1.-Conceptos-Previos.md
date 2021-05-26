@@ -10,7 +10,7 @@ The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumptio
 
 ---
 
-# [1.3 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/
+# [1.3 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Platform-Designer-(anteriormente-Qsys))
 
 Platform Designer is a tool found in Quartus that automatically creates logic interconnection to intellectual property (IP) components and to subsystems. It's a great tool in saving time and effort while designing.
 
