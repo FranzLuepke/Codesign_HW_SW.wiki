@@ -38,7 +38,7 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
 
 ***
 
-# Solución de problemas
+# Links externos de solución de problemas
 * [Can't locate Getopt/Long.pm when generating a Qsys Project](https://community.intel.com/t5/Intel-Quartus-Prime-Software/Can-t-locate-Getopt-Long-pm-when-generating-a-Qsys-Project/m-p/734471)
 * [Does Platform Designer work on Ubuntu 18.04?](https://community.intel.com/t5/FPGA-SoC-And-CPLD-Boards-And/Does-Platform-Designer-work-on-Ubuntu-18-04/td-p/724025)
 
