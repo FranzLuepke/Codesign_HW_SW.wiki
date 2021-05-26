@@ -1,6 +1,6 @@
 * [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
 * [Installation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Installation)
-* [Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Key-Concepts)
+* [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.-Key-Concepts)
   * [Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Boot-Stages)
   * [DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/DE0-Nano-SoC)
   * [Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Platform-Designer-(formerly-Qsys))
