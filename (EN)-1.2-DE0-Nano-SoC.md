@@ -16,18 +16,11 @@ The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V d
 
 # Field Programmable Gate Array (FPGA)
 
-An FPGA is a semiconductor Integrated Circuit (IC) which allows the electrical functionality to be reconfigured, these changes occur in the hardware, rather than in software
-
-## Additional Resources
-* [What is an FPGA? - Intel](https://www.intel.com/content/www/us/en/products/details/fpga/resources/overview.html)
-* [FPGA vs. GPU for Deep Learning](https://www.intel.com/content/www/us/en/artificial-intelligence/programmable/fpga-gpu.html)
-* [What Is an FPGA and Why Is It a Big Deal?](https://www.prowesscorp.com/what-is-fpga/)
-* [Intel® FPGAs & SoC FPGAs](https://www.intel.la/content/www/xl/es/products/details/fpga.html)
-* [Dispositivos FPGA Intel® y programables](https://www.intel.la/content/www/xl/es/products/programmable.html)
-* [¿Qué es FPGA?](https://academy.bit2me.com/que-es-fpga/)
-* [Qué es un FPGA: características y utilidad de este tipo de componente](https://hardzone.es/reportajes/que-es/fpga-caracteristicas-utilidad/)
+An FPGA is a semiconductor Integrated Circuit (IC) which allows the electrical functionality to be reconfigured, these changes occur in the hardware, rather than in software. Its main characteristic is that unlike other types of processors, the circuitry in an FPGA is not hard etched, so it can be constantly reprogrammed. FPGA users benefit from high flexibility, high performance, great integration, low costs. All this in exchange for a more complicated development process, compared to another methods, like processors, GPUs or microcontrollers.
 
 ## Hardware
+
+In this Wiki, DE0-Nano-SoC FPGA device will be used, which comes with the following characteristics:
 * Altera Cyclone V SE 5CSEMA4U23C6N device
 * Serial configuration device EPCS128
 * USB Blaster II onboard for programming; JTAG Mode
@@ -44,9 +37,13 @@ An FPGA is a semiconductor Integrated Circuit (IC) which allows the electrical f
 
 # Hard Processor System (HPS)
 
+
+
 The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices.
 
 ## Hardware
+
+In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the following characteristics:
 * 925 MHz Dual core ARM Cortex A9 processor
 * 1GB DDR3 SDRAM (32-bit data bus)
 * 1 Gigabit Ethernet PHY with RJ45 connector
@@ -57,3 +54,16 @@ The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and 
 * Warm reset button and cold reset button
 * One user button and one user LED
 * LTC 2x7 expansion header
+
+***
+
+## Additional Resources and References
+### FPGA
+* [What is an FPGA? - Intel](https://www.intel.com/content/www/us/en/products/details/fpga/resources/overview.html)
+* [FPGA vs. GPU for Deep Learning](https://www.intel.com/content/www/us/en/artificial-intelligence/programmable/fpga-gpu.html)
+* [What Is an FPGA and Why Is It a Big Deal?](https://www.prowesscorp.com/what-is-fpga/)
+* [Intel® FPGAs & SoC FPGAs](https://www.intel.la/content/www/xl/es/products/details/fpga.html)
+* [Dispositivos FPGA Intel® y programables](https://www.intel.la/content/www/xl/es/products/programmable.html)
+* [¿Qué es FPGA?](https://academy.bit2me.com/que-es-fpga/)
+* [Qué es un FPGA: características y utilidad de este tipo de componente](https://hardzone.es/reportajes/que-es/fpga-caracteristicas-utilidad/)
+### HPS
