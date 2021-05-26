@@ -5,6 +5,28 @@
 [Inicio](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio)
 * [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
   * [1.1 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-Proceso-de-arranque)
+  * [1.2 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-DE0-Nano-SoC)
+  * [1.3 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Platform-Designer-(anteriormente-Qsys))
+  * [1.4 Interfaces estándar](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.4-Interfaces-estándar)
+  * [1.5 Árbol de dispositivos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.5-Árbol-de-dispositivos)
+  * [1.6 Kernel de Linux](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Kernel-de-Linux)
+  * [1.7 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.7-Componentes-de-Propiedad-Intelectual-(IP-en-inglés))
+* [2. Instalación](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Instalación)
+  * [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0)
+  * [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
+  * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
+    * [2.3.1 Depurado GNU (Servidor remoto)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3.1-Depurado-GNU-(Servidor-remoto))
+* [3. Metodología](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.-Metodología)
+  * [3.1 Configuración de ambiente](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.1-Configuración-de-ambiente)
+  * [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
+    * [3.2.1 Creación de componentes IP personalizados](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Creación-de-componentes-IP-personalizados)
+    * [3.2.2 Configuración de sistema en Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.2-Configuración-de-sistema-en-Platform-Designer)
+    * [3.2.3 Descripción de hardware de componentes IP personalizados](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.3-Descripción-de-hardware-de-componentes-IP-personalizados)
+  * [3.3 Aplicaciones software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3-Aplicaciones-de-software)
+    * [3.3.1 Aplicaciones de espacio de usuario (User space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.1-Aplicaciones-de.espacio-de-usuario-(User-space))
+    * [3.3.2 Aplicaciones de espacio de usuario (Kernel space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.2-Aplicaciones-de-espacio-de-usuario-(Kernel-space))
+* [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
+
 
 # English guide
 
