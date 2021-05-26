@@ -17,8 +17,8 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
     Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
   * **Solución**
 
-    En el terminal de Linux:
-    * Ingrese el siguiente comando para instalar la librería de Perl.
+    Ingrese los siguiente comandos en el terminal de Linux:
+    * Instale la librería de Perl.
       ```bash
       sudo apt install libgetopt-simple-perl
       ```
@@ -26,7 +26,7 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
       ```bash
       cd ~/intelFPGA_lite/19.1/quartus/linux64/perl/bin/
       ```
-    * Por seguridad, haga una copia del directorio _perl_.
+    * Por seguridad, haga una copia del archivo _perl_.
       ```bash
       mv perl perl_old
       ```
