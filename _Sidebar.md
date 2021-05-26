@@ -11,8 +11,7 @@ Guía en español
   * [1.5 Árbol de dispositivos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.5-Árbol-de-dispositivos)
   * [1.6 Kernel de Linux](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Kernel-de-Linux)
   * [1.7 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.7-Componentes-de-Propiedad-Intelectual-(IP-en-inglés))
-* [2. Herramientas de software
-](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Herramientas-de-software)
+* [2. Herramientas de software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Herramientas-de-software)
   * [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0)
   * [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
   * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
