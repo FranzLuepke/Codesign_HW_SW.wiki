@@ -57,6 +57,8 @@ Linux is an operating system used in many computing devices such as personal com
 
 ## FPGA
 
+# Additional Links
+
 For additional information about boot options for the Cyclone V refer to the following links:
 * [Booting and Configuration Introduction](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_5400a.pdf)
 * [AN 709: HPS SoC Boot Guide - Cyclone V SoC Development Kit](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an709.pdf)
