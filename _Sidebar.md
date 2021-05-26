@@ -1,4 +1,8 @@
 * [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
+Español
+[(ES) 1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
+
+English
 * [(EN) 1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
   * [(EN) 1.1 Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-Boot-Stages)
   * [1.2 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.2-DE0-Nano-SoC)
