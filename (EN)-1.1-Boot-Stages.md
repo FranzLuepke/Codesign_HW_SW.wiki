@@ -35,23 +35,23 @@ The boot loader is in charge of loading the operating system and passing the sof
 > ### U-Boot
 > The U-Boot (Universal Boot Loader) is an open-source, primary boot loader used in embedded devices to package the instructions to boot the device's operating system kernel. It is available for a number of computer architectures, including 68k, ARM, Blackfin, MicroBlaze, MIPS, Nios, SuperH, PPC, RISC-V and x86.
 
+The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS or a kernel OS, as Linux. For this guide, Linux Kernel is being used.
+
 ## Linux Kernel
 Linux Kernel is the most important and crucial part of an operating system (OS) used in many computing devices such as personal computers, servers, smartphones, embedded systems and others. As stated before, Linux is not an OS, but makes part of it. It is common to get confused as most people call Linux refering to the whole OS and not just the kernel, as it should be. Many reasons are found for using Linux Kernel rather that a Bare-Metal Application, but from them one of the most important in this guide is Linux’s built-in drivers that support plenty of devices, as the USB and Ethernet ports of the development board and allow us to skip writing drivers for these. The developer can take advantage of these drivers and their high-level abstraction layers provided to use the devices.
 
 > ### Operating System (OS)
-> The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS or a kernel OS, as Linux. For this guide, Linux OS is being used.
-
-> ### Ubuntu 18.04 LTS
-> This operating system 
+> An OS is ...
+> > ### Ubuntu 18.04 LTS
+> > This operating system 
 
 ## User application
+In this step the boot flow ends, enabling the user to interact with the system through terminal or grapical interfaces (the later one most commonly know a GUI [_Graphic User Interface_]). This process is a mixture of automatic and manually running scripts, which are mainly coded in low or high level programming languages (as C, C++, Java, Python...).
 
-In this step the boot flow ends enabling the user the interaction with the system through terminal or grapical interfaces (the later one most commonly know a GUI [_Graphic User Interface_]). This process is a mixture of automatic and manual running scripts, that are mainly running from low or high level programming languages (as C, C++, Java, Python...).
-
-> Initial scripts
+> ### Initial scripts
 > Besides the critical code that must be running for the system to work, the user may include additional scripts to run when the operating system is already running. These scripts are located at a startup section (or called from an startup script), and are useful when the user needs to them to run every time the board is turned on (or almost aways). Without including the scripts in this section, they should be called manually as "End applications".
 
-> End application
+> ### End application
 > As mentioned above, these user applications run from high or low level programming languages scripts. These might be interpreted or compiled languages. There are several ways of running these scripts based on the language, wheter they are compiled or not, and if there is an executable for them.
 > In this guide, we will be working with C and C++ scripts, although other languages as Java or Python may be included, as a minimal installation of Ubuntu 18.04 is used as OS.
 
