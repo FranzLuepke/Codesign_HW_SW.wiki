@@ -7,6 +7,7 @@ Guía en español
   * [1.1 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-Proceso-de-arranque)
 
 English guide
+
 [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
 * [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
   * [1.1 Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-Boot-Stages)
