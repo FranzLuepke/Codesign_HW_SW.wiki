@@ -17,7 +17,7 @@ Guía en español
   * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
     * [2.3.1 Depurado GNU (Servidor remoto)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3.1-Depurado-GNU-(Servidor-remoto))
 * [3. Metodología](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.-Metodología)
-  * [3.1 Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.1-Ambient-Configuration)
+  * [3.1 Configuración de ambiente](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.1-Configuración-de-ambiente)
   * [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Hardware-Configuration-and-Synthetization)
     * [3.2.1 Custom IP Component Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Custom-IP-Component-Creation)
     * [3.2.2 Platform Designer System Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.2-Platform-Designer-System-Configuration)
