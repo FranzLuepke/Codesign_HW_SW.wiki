@@ -1,8 +1,8 @@
 * [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
 
 Guía en español
-* [(ES) 1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
-  * [(ES) 1.1 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-Proceso-de-arranque)
+* [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
+  * [1.1 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-Proceso-de-arranque)
 
 English guide
 * [(EN) 1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
