@@ -25,4 +25,4 @@ The device tree is a data structure that describes the hardware components of a 
 
 # [1.6 Componentes de Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Componentes-de-Propiedad-Intelectual-(IP-en-ingl%C3%A9s))
 
-Platform Designer is a tool found in Quartus that automatically creates logic interconnection to intellectual property (IP) components and to subsystems. It's a great tool in saving time and effort while designing.
+An IP component is a custom user-defined hardware design block that is intended to be add to Platform Designer system.
