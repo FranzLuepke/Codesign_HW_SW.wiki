@@ -22,7 +22,7 @@ English guide
   * [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
   * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
     * [2.3.1 GNU Debugger (remote server)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/2.3.1-GNU-Debugger-(remote-server))
-* [3. Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-3.-Methodology)
+* [3. Methodology](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.-Methodology)
   * [3.1 Ambient Configuration](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.1-Ambient-Configuration)
   * [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2-Hardware-Configuration-and-Synthetization)
     * [3.2.1 Custom IP Component Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2.1-Custom-IP-Component-Creation)
