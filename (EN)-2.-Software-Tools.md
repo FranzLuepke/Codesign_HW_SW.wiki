@@ -1,103 +1,61 @@
-# Herramientas
-Las diferentes herramienras de software se pueden obtener en [Download Center for FPGAs](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html).
+# Tools
+The different tools can be obtained at [Download Center for FPGAs](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html).
 
-Las herramientas básicas con las que se trabajará en esta guía son las siguientes:
+The basic tools to work in this guide are the following:
 
-* [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0)
-* [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
-* [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA) (Opcional)
-
----
-# Errores
-
-## Error en la generación de HDL en Quartus 19.1
-* Can't locate Getopt/Long.pm
-  * **Error**
-
-    Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
-  * **Solución**
-
-    En el terminal de Linux:
-    * Ingrese el siguiente comando para instalar la librería de Perl.
-      ```bash
-      sudo apt install libgetopt-simple-perl
-      ```
-    * Vaya al directorio _perl/bin/_ (Asumiendo que se instaló Quartus en el directorio por defecto).
-      ```bash
-      cd ~/intelFPGA_lite/19.1/quartus/linux64/perl/bin/
-      ```
-    * Por seguridad, haga una copia del directorio _perl_.
-      ```bash
-      mv perl perl_old
-      ```
-    * Haga un link a la nueva instalación de _perl_.
-      ```bash
-      ln -s /usr/bin/perl
-      ```
-    * Vuelva a correr Quartus.
+* [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1-Quartus-Prime-Lite-19.1.0)
+* [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
+* [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA) (Optional)
 
 ***
 
-# Solución de problemas
+# Troubleshooting
+## Problems with HDL generation in Quartus 19.1
+* Can't locate Getopt/Long.pm
+  * **Error**
+    Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
+  * Solution
+
+    In the Linux terminal write the following commands:
+
+    * Install Perl library.
+
+      ```bash
+      sudo apt install libgetopt-simple-perl
+      ```
+
+    * Go to _perl/bin/_ directory (Assuming you used the default directory).
+
+      ```bash
+      cd ~/intelFPGA_lite/19.1/quartus/linux64/perl/bin/
+      ```
+
+    * Make a copy of _perl_ file.
+
+      ```bash
+      mv perl perl_old`
+      ```
+
+    * Make a link to new _perl_ file.
+
+      ```bash
+      ln -s /usr/bin/perl`
+      ```
+
+    * Relaunch Quartus.
+
+# External troubleshooting links
 * [Can't locate Getopt/Long.pm when generating a Qsys Project](https://community.intel.com/t5/Intel-Quartus-Prime-Software/Can-t-locate-Getopt-Long-pm-when-generating-a-Qsys-Project/m-p/734471)
 * [Does Platform Designer work on Ubuntu 18.04?](https://community.intel.com/t5/FPGA-SoC-And-CPLD-Boards-And/Does-Platform-Designer-work-on-Ubuntu-18-04/td-p/724025)
 
 ***
-# Referencias
-Solución tomada de [este link](http://www.armadeus.org/wiki/index.php?title=Quartus_installation_on_Linux#Perl_Getopt::Long). (Sección "Version 19.1 prime lite").
+
+# References
+Solution taken from [here](http://www.armadeus.org/wiki/index.php?title=Quartus_installation_on_Linux#Perl_Getopt::Long). ("Version 19.1 prime lite" section)
 
 ***
 
-
-
-
-
-[Download Center for FPGAs](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
-## Tools
-* Quartus Prime Lite 19.1.0
-* Intel SoC FPGA Embedded Development Suite
-* Arm* Development Studio for Intel® SoC FPGA
-
----
-# Troubleshooting
-
-## Problems with HDL generation in Quartus 19.1
-### Can't locate Getopt/Long.pm
-#### Error
-Can't locate Getopt/Long.pm in @INC (you may need to install the Getopt::Long module)
-#### Solution
-* Install the following library:
-
-```bash
-sudo apt install libgetopt-simple-perl
-```
-
-* Go to perl/bin/ directory:
-
-```bash
-cd <your-quartus-installation-path>/intelFPGA_lite/19.1/quartus/linux64/perl/bin/
-```
-
-* Make a copy of perl directory:
-
-```bash
-mv perl perl_old`
-```
-
-* Make a link to new install perl:
-
-```bash
-ln -s /usr/bin/perl`
-```
-
-* Relaunch Quartus.
-
-#### References
-Solution taken from [here](http://www.armadeus.org/wiki/index.php?title=Quartus_installation_on_Linux#Perl_Getopt::Long). ("Version 19.1 prime lite" section)
----
 # Links
-
-
 ## Quartus
 * [Using USB Blaster / USB Blaster II under Linux](https://rocketboards.org/foswiki/Documentation/UsingUSBBlasterUnderLinux)
 ## Verilog
