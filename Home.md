@@ -1,6 +1,6 @@
 # [Inicio - En español](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio)
 
-¡Bienvenido a la wiki Codesign_HW_SW!
+¡Bienvenido a la wiki de Codesign_HW_SW!
 
 # [Home - In english](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
 
