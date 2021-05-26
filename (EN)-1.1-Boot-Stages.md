@@ -58,6 +58,7 @@ In this step the boot flow ends, enabling the user to interact with the system t
 ---
 
 # Boot Sources
+Several different boot sources exist. 
 
 ## SD/MMC
 
