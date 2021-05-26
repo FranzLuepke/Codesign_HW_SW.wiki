@@ -57,6 +57,8 @@ Linux is an operating system used in many computing devices such as personal com
 
 ## FPGA
 
+***
+
 # Additional Links
 
 For additional information about boot options for the Cyclone V refer to the following links:
