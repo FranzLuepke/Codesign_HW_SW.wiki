@@ -47,7 +47,7 @@ Linux is an operating system used in many computing devices such as personal com
 
 ---
 
-# Fuente de arranque
+# Fuentes de arranque
 
 ## SD/MMC
 
