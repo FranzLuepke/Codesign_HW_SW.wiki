@@ -10,7 +10,6 @@ Las herramientas básicas con las que se trabajará en esta guía son las siguie
 ***
 
 # Errores
-
 ## Error en la generación de HDL en Quartus 19.1
 * Can't locate Getopt/Long.pm
   * **Error**
