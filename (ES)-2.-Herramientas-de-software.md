@@ -3,8 +3,8 @@ Las diferentes herramienras de software se pueden obtener en [Download Center fo
 
 Las herramientas básicas con las que se trabajará en esta guía son las siguientes:
 
-* [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1-Quartus-Prime-Lite-19.1.0)
-* [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
+* [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0)
+* [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
 * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA) (Opcional)
 
 ---
