@@ -74,7 +74,8 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 * [¿Qué es FPGA?](https://academy.bit2me.com/que-es-fpga/)
 * [Qué es un FPGA: características y utilidad de este tipo de componente](https://hardzone.es/reportajes/que-es/fpga-caracteristicas-utilidad/)
 ### HPS
-* 
+* [Introduction to Cyclone V Hard Processor System (HPS)](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/HPS_INTRO_54001.pdf)
+* [Using an FPGA to Navigate China’s Railroads - Hard Processor System](https://hackaday.com/tag/hard-processor-system/)
 ### Cyclone V
 * [Cyclone V Device Handbook: Volume 1: Device Interfaces and Integration](https://www.intel.com/content/www/us/en/programmable/documentation/sam1403481100977.html)
 ### DE0-Nano-Soc
