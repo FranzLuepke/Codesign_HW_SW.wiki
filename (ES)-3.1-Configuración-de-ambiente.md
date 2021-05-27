@@ -29,3 +29,4 @@ Linux 4.9.78-ltsi
 Ubuntu was chosen as the Root File System to work with, although other options as Angstrom.
 
 ubuntu-18.04.3-minimal-armhf-2020-02-10
+[Ubuntu 18.04.3 - Minimal armhf - 2020-02-10](https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-18.04.3-minimal-armhf-2020-02-10.tar.xz)
