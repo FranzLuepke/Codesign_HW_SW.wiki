@@ -1,4 +1,4 @@
-* [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
+# [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
 
 Guía en español
 
