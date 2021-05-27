@@ -28,8 +28,8 @@
     * [3.3.2 Aplicaciones de espacio de kernel (Kernel space)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.3.2-Aplicaciones-de-espacio-de-kernel-(Kernel-space))
 * [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
-### English guide
-[Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
+## English guide
+### [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
 * [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-DE0-Nano-SoC)
   * [1.2 Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.2-Boot-Stages)
