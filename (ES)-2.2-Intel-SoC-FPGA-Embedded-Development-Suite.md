@@ -47,3 +47,7 @@ In the "Installing Intel SoC FPGA Embedded Development Suite Standard Edition 19
 
 10. In the **Installation Complete** window you can decide to install "DS-5" by selecting "Launch DS-5 installation" and then click "Finish".
 > IMG
+
+# Relevant Links
+* [Platform Designer - Intel® Quartus® Prime Pro Edition
+User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qpp-platform-designer.pdf)
