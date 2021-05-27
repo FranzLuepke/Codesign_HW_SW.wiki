@@ -1,7 +1,6 @@
 # [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
 
 ## Guía en español
-
 ### [Inicio](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio)
 * [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-DE0-Nano-SoC)
