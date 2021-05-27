@@ -12,14 +12,12 @@ The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V d
 
 ![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
 
----
+***
 
 # Field Programmable Gate Array (FPGA)
-
 An FPGA is a semiconductor Integrated Circuit (IC) which allows the electrical functionality to be reconfigured, these changes occur in the hardware, rather than in software. Its main characteristic is that unlike other types of processors, the circuitry in an FPGA is not hard etched, so it can be constantly reprogrammed. FPGA users benefit from high flexibility, high performance, great integration, low costs. All this in exchange for a more complicated development process, compared to another methods, like processors, GPUs or microcontrollers.
 
 ## Hardware
-
 In this Wiki, DE0-Nano-SoC FPGA device will be used, which comes with the following characteristics:
 * Altera Cyclone V SE 5CSEMA4U23C6N device
 * Serial configuration device EPCS128
@@ -33,16 +31,13 @@ In this Wiki, DE0-Nano-SoC FPGA device will be used, which comes with the follow
 * One 10 pin Analog input expansion header
 * A/D converter, 4 wire SPI interface with FPGA
 
----
+***
 
 # Hard Processor System (HPS)
+The HPS portion of the Cyclone V IC is made up by MicroProcessor Unit (MPU), flash memory controllers, SDRAM L3 Interconnect, on-chip memories, peripherals (support and interface), debug capabilities, and Phase-Locked Loops (PLLs). In the case of the DE0-Nano-SoC, the MPU is an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices. This MPU supports supports symmetric and asymmetrica multiprocessing (SMP and AMP).
 
-
-
-The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices.
 
 ## Hardware
-
 In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the following characteristics:
 * 925 MHz Dual core ARM Cortex A9 processor
 * 1GB DDR3 SDRAM (32-bit data bus)
@@ -76,6 +71,7 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 ### HPS
 * [Introduction to Cyclone V Hard Processor System (HPS)](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/HPS_INTRO_54001.pdf)
 * [Using an FPGA to Navigate China’s Railroads - Hard Processor System](https://hackaday.com/tag/hard-processor-system/)
+* [Cyclone V Hard Processor System Technical Reference Manual](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_54001.pdf)
 ### Cyclone V
 * [Cyclone V Device Handbook: Volume 1: Device Interfaces and Integration](https://www.intel.com/content/www/us/en/programmable/documentation/sam1403481100977.html)
 ### DE0-Nano-Soc
