@@ -44,7 +44,7 @@ English guide
   * [1.6 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-components)
 * [2. Software Tools](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.-Software-Tools)
   * [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1-Quartus-Prime-Lite-19.1.0)
-    * [2.1.1 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.3-Platform-Designer-(formerly-Qsys))
+    * [2.1.1 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1.1-Platform-Designer-(formerly-Qsys))
   * [2.2 Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
   * [2.3 Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
     * [2.3.1 GNU Debugger (remote server)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.3.1-GNU-Debugger-(remote-server))
