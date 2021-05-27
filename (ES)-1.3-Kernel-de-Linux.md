@@ -31,6 +31,7 @@ cd /root/<your-module-path>
 # Additional links
 ### General
 * [Compiling Linux Kernel and Root Filesystem](https://rocketboards.org/foswiki/Documentation/A10GSRDV1501CompilingLinuxKernel)
+* [Explaining kernel space with a real world example](http://www.diva-portal.org/smash/get/diva2:546725/FULLTEXT01.pdf)
 ### Linux Kernel
 [Is Linux an Operating System or a Kernel?](https://www.fosslinux.com/42926/is-linux-an-operating-system-or-a-kernel.htm)
 ### Root File System (rootfs)
