@@ -63,22 +63,23 @@ These are the devices from which the OS can begin. It can be from a hard disk dr
 ## Cyclone V Boot Sources
 In the case of the HPS can boot from the following sources:
 
-### Secure Digital Card/MultiMediaCard (SD Card/MMC)
-Booting from an SD Card can be made in two different ways:
-* Raw mode: Preloader images are at address0. This way allows no partitions.
-* Partition mode: Preloader images are at offset 0 on a ID=A2 partition on the card. In this case, the preloader is called by the master boot record (MBR).
+  ### Secure Digital Card/MultiMediaCard (SD Card/MMC)
+  Booting from an SD Card can be made in two different ways:
+  * Raw mode: Preloader images are at address0. This way allows no partitions.
+  * Partition mode: Preloader images are at offset 0 on a ID=A2 partition on the card. In this case, the preloader is called by the master 
+  boot record (MBR).
 
-### Quad Serial Peripheral Interface (QSPI)
-In this case, the four Preloader images are located at the beginning of the QSPI address space, and occupy 256 KB.
+  ### Quad Serial Peripheral Interface (QSPI)
+  In this case, the four Preloader images are located at the beginning of the QSPI address space, and occupy 256 KB.
 
-### NAND Flash memory
-In this case, the Preloader images are located at the beginning of the flash memory. Each image starts at NAND flash block boundary.
+  ### NAND Flash memory
+  In this case, the Preloader images are located at the beginning of the flash memory. Each image starts at NAND flash block boundary.
 
-### FPGA
-In this case, the following operations are performed int the Boot ROM:
-1. Waits till the FPGA is configured and in user mode.
-2. Verifies that the booting from FPGA was enabled in the FPGA.
-3. Jumps to address 0xC0000000, which corresponds to offset 0 on the HPS-to-FPGA bridge.
+  ### FPGA
+  In this case, the following operations are performed int the Boot ROM:
+  1. Waits till the FPGA is configured and in user mode.
+  2. Verifies that the booting from FPGA was enabled in the FPGA.
+  3. Jumps to address 0xC0000000, which corresponds to offset 0 on the HPS-to-FPGA bridge.
 
 ***
 
