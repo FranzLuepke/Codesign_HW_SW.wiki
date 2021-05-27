@@ -40,3 +40,8 @@ The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and 
 * Warm reset button and cold reset button
 * One user button and one user LED
 * LTC 2x7 expansion header
+
+***
+
+# Relevant Links
+* [Cyclone V Device Handbook: Volume 1: Device Interfaces and Integration](https://www.intel.com/content/www/us/en/programmable/documentation/sam1403481100977.html)
