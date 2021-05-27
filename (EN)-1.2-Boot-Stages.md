@@ -41,9 +41,10 @@ The boot loader loads the OS stage which could be a Bare-Metal Application, RTOS
 Linux Kernel is the most important and crucial part of an operating system (OS) used in many computing devices such as personal computers, servers, smartphones, embedded systems and others. As stated before, Linux is not an OS, but makes part of it. It is common to get confused as most people call Linux refering to the whole OS and not just the kernel, as it should be. Many reasons are found for using Linux Kernel rather that a Bare-Metal Application, but from them one of the most important in this guide is Linux’s built-in drivers that support plenty of devices, as the USB and Ethernet ports of the development board and allow us to skip writing drivers for these. The developer can take advantage of these drivers and their high-level abstraction layers provided to use the devices.
 
 > ### Operating System (OS)
-> An OS is ...
+> An OS is the software which allows for interaction between the hardware and the user. It is the platform which enables to run programs and communicate with the peripherals (as keyboard, mouse, monitor...), this last is done through drivers.
 > > ### Ubuntu 18.04 LTS
-> > This operating system 
+> > Ubuntu is a free, open-source, supported OS. It is a Linux distribution based on Debian, made for computers and servers. At this moment, the lastest known version is Ubuntu 20.04, but Ubuntu 18.04 was used since the software was intended to work with ROS Melodic.
+[Ubuntu 18.04.3 - Minimal armhf - 2020-02-10](https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-18.04.3-minimal-armhf-2020-02-10.tar.xz)
 
 ## User application
 In this step the boot flow ends, enabling the user to interact with the system through terminal or grapical interfaces (the later one most commonly know a GUI [_Graphic User Interface_]). This process is a mixture of automatic and manually running scripts, which are mainly coded in low or high level programming languages (as C, C++, Java, Python...).
@@ -76,3 +77,5 @@ For additional information about boot options for the Cyclone V refer to the fol
 * [Booting and Configuration Introduction](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_5400a.pdf)
 * [AN 709: HPS SoC Boot Guide - Cyclone V SoC Development Kit](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an709.pdf)
 * [Booting Your Computer](https://openbookproject.net/courses/intro2ict/hardware/booting.html)
+# Operating System
+* [What is Operating System? Explain Types of OS, Features and Examples](https://www.guru99.com/operating-system-tutorial.html)
