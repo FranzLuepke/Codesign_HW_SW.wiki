@@ -74,3 +74,8 @@ This method requires you to have a Verilog, VHDL or System Verilog file that met
 > IMG
 12. Choose the _Add File..._ button
 > IMG
+
+***
+
+# Relevant Links
+* [Making Qsys Component](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/Making_Qsys_Components_15_0.pdf)
