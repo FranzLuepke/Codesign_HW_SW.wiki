@@ -64,3 +64,4 @@ This tab allows for a hierarchical view od the components, signals and connectio
 # Relevant Links
 * [Platform Designer - Intel® Quartus® Prime Pro Edition
 User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qpp-platform-designer.pdf)
+* [Creating Qsys Components](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/qts/qsys_components.pdf)
