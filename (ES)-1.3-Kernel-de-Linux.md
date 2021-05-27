@@ -10,9 +10,18 @@ A module runs in the kernel space and applications run in the user space.
 
 ## Kernel space
 In kernel space...
-
-### Kernel modules
+### Drivers and Kernel modules
 A kernel module is...
+
+#### Char drivers
+* [lkm/ebbchar.c](https://github.com/Shubham617/lkm/blob/master/ebbchar.c)
+
+#### Device drivers
+
+#### Platform drivers
+* [Platform Devices and Drivers](https://www.kernel.org/doc/Documentation/driver-model/platform.txt)
+* [platform_driver_register](https://egeeks.github.io/kernal/device-drivers/API-platform-driver-register.html)
+
 
 # Additional links
 ### General
