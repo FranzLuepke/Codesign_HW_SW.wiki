@@ -80,5 +80,6 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 ### DE0-Nano-Soc
 * [Resources - DE0-Nano-SoC Kit/Atlas-SoC Kit](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4)
 * [DE0-Nano-SoC - CD-ROM Downloads](http://download.terasic.com/downloads/cd-rom/de0-nano-soc/)
+* [Arduino - DE0-NANO-SOC](https://fpgalover.com/component/content/article/17-de0-nano-soc/19-7-arduino-de0-nano-soc?Itemid=101#:~:text=Arduino%20%2D%20DE0%2DNANO%2DSOC&text=El%20proyecto%20FPGArduino%20consiste%20en,o%20MIPS%20grupo%20de%20instrucciones.)
 ### DE10-Nano
 * [DE10-Nano Development Board - RocketBoards](https://rocketboards.org/foswiki/Documentation/DE10NanoDevelopmentBoard)
