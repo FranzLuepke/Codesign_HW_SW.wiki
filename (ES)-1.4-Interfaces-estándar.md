@@ -38,3 +38,9 @@ The DE0-Nano SoC HPS has the following bridges:
 * FPGA-HPS Bridge.
 
 ![AXI_Bridge_Block](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/AXI_Bridge_Block.png)
+
+***
+
+# Relevant Links
+* [Avalon® Interface Specifications - Intel](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/mnl_avalon_spec.pdf)
+* [Avalon Interface Specifications - Altera](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/mnl_avalon_spec_1_3.pdf)
