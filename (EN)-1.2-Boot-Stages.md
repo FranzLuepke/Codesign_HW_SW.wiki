@@ -43,8 +43,7 @@ Linux Kernel is the most important and crucial part of an operating system (OS) 
 > ### Operating System (OS)
 > An OS is the software which allows for interaction between the hardware and the user. It is the platform which enables to run programs and communicate with the peripherals (as keyboard, mouse, monitor...), this last is done through drivers.
 > > ### Ubuntu 18.04 LTS
-> > Ubuntu is a free, open-source, supported OS. It is a Linux distribution based on Debian, made for computers and servers. At this moment, the lastest known version is Ubuntu 20.04, but Ubuntu 18.04 was used since the software was intended to work with ROS Melodic.
-[Ubuntu 18.04.3 - Minimal armhf - 2020-02-10](https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-18.04.3-minimal-armhf-2020-02-10.tar.xz)
+> > Ubuntu is a free, open-source, supported OS. It is a Linux distribution based on Debian, made for computers and servers. LTS stand for Long Term Support, meaning that is meant to be a stable version for a long time. At this moment, the lastest known version is Ubuntu 20.04, but Ubuntu 18.04 was used since the software was intended to work with ROS Melodic.
 
 ## User application
 In this step the boot flow ends, enabling the user to interact with the system through terminal or grapical interfaces (the later one most commonly know a GUI [_Graphic User Interface_]). This process is a mixture of automatic and manually running scripts, which are mainly coded in low or high level programming languages (as C, C++, Java, Python...).
@@ -59,15 +58,27 @@ In this step the boot flow ends, enabling the user to interact with the system t
 ---
 
 # Boot Sources
-Several different boot sources exist. 
+These are the devices from which the OS can begin. It can be from a hard disk drive, a USB device, a CD, a network interface, a SD card and others. It is important to have some hardware and software that enables for this taks to happen. In a modern computer the BIOS is made to select and boot from devices that are bootable.
 
-## SD/MMC
+## Cyclone V Boot Sources
+In the case of the HPS can boot from the following sources:
 
-## QSPI
+### Secure Digital Card/MultiMediaCard (SD Card/MMC)
+Booting from an SD Card can be made in two different ways:
+* Raw mode: Preloader images are at address0. This way allows no partitions.
+* Partition mode: Preloader images are at offset 0 on a ID=A2 partition on the card. In this case, the preloader is called by the master boot record (MBR).
 
-## NAND
+### Quad Serial Peripheral Interface (QSPI)
+In this case, the four Preloader images are located at the beginning of the QSPI address space, and occupy 256 KB.
 
-## FPGA
+### NAND Flash memory
+In this case, the Preloader images are located at the beginning of the flash memory. Each image starts at NAND flash block boundary.
+
+### FPGA
+In this case, the following operations are performed int the Boot ROM:
+1. Waits till the FPGA is configured and in user mode.
+2. Verifies that the booting from FPGA was enabled in the FPGA.
+3. Jumps to address 0xC0000000, which corresponds to offset 0 on the HPS-to-FPGA bridge.
 
 ***
 
@@ -77,5 +88,5 @@ For additional information about boot options for the Cyclone V refer to the fol
 * [Booting and Configuration Introduction](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_5400a.pdf)
 * [AN 709: HPS SoC Boot Guide - Cyclone V SoC Development Kit](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an709.pdf)
 * [Booting Your Computer](https://openbookproject.net/courses/intro2ict/hardware/booting.html)
-# Operating System
+### Operating System
 * [What is Operating System? Explain Types of OS, Features and Examples](https://www.guru99.com/operating-system-tutorial.html)
