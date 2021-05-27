@@ -11,8 +11,15 @@ A module runs in the kernel space and applications run in the user space.
 ## Kernel space
 In kernel space...
 
-### Kernel modules
+### Drivers and Kernel modules
 A kernel module is...
+
+#### Char drivers
+
+#### Device drivers
+
+#### Platform drivers
+* [Platform Devices and Drivers](https://www.kernel.org/doc/Documentation/driver-model/platform.txt)
 
 # Additional links
 ### General
