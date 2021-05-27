@@ -23,3 +23,8 @@ A kernel module is...
 ### Root File System (rootfs)
 * [Chapter 3. The Root Filesystem](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03.html#purpose2)
 * [3.2. The root filesystem](https://tldp.org/LDP/sag/html/root-fs.html)
+
+***
+
+# Relevant Links
+* [Linux Device Drivers](https://bootlin.com/doc/books/ldd3.pdf)
