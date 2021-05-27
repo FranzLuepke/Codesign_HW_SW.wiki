@@ -60,6 +60,7 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 # DE0-Nano-SoC Development Kit Software Resources
 
 * [Resources - DE0-Nano-SoC Kit/Atlas-SoC Kit](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4)
+* [DE0-Nano-SoC - CD-ROM Downloads](http://download.terasic.com/downloads/cd-rom/de0-nano-soc/)
 
 ***
 
