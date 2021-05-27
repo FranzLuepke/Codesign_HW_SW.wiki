@@ -27,3 +27,6 @@ Este wiki introduce los conceptos relacionados al codiseño hardware-software us
 
 ## [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
+
+# Most Relevant Links
+* [Building embedded Linux for the Terasic DE10-Nano (and other Cyclone V SoC FPGAs)](https://bitlog.it/20170820_building_embedded_linux_for_the_terasic_de10-nano.html)
