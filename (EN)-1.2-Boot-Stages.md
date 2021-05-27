@@ -70,7 +70,7 @@ Several different boot sources exist.
 
 ***
 
-# Additional Links
+# Relevant Links
 
 For additional information about boot options for the Cyclone V refer to the following links:
 * [Booting and Configuration Introduction](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_5400a.pdf)
