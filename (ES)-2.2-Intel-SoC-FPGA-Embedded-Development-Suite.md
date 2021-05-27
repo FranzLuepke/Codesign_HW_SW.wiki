@@ -49,5 +49,4 @@ In the "Installing Intel SoC FPGA Embedded Development Suite Standard Edition 19
 > IMG
 
 # Relevant Links
-* [Platform Designer - Intel® Quartus® Prime Pro Edition
-User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qpp-platform-designer.pdf)
+* [Altera SoC Embedded Design Suite User Guide](https://www.intel.co.jp/content/dam/altera-www/global/ja_JP/pdfs/literature/ug/ug_soc_eds.pdf)
