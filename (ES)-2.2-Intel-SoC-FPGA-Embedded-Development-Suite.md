@@ -50,3 +50,4 @@ In the "Installing Intel SoC FPGA Embedded Development Suite Standard Edition 19
 
 # Relevant Links
 * [Altera SoC Embedded Design Suite User Guide](https://www.intel.co.jp/content/dam/altera-www/global/ja_JP/pdfs/literature/ug/ug_soc_eds.pdf)
+* [Intel SoC FPGA Embedded Development Suite (SoC EDS) User Guide](https://www.intel.com/content/www/us/en/programmable/documentation/lro1402536290550.html)
