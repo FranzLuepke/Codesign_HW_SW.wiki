@@ -18,7 +18,7 @@ The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V d
 An FPGA is a semiconductor Integrated Circuit (IC) which allows the electrical functionality to be reconfigured, these changes occur in the hardware, rather than in software. Its main characteristic is that unlike other types of processors, the circuitry in an FPGA is not hard etched, so it can be constantly reprogrammed. FPGA users benefit from high flexibility, high performance, great integration, low costs. All this in exchange for a more complicated development process, compared to another methods, like processors, GPUs or microcontrollers.
 
 ## Hardware
-In this Wiki, DE0-Nano-SoC FPGA device will be used, which comes with the following characteristics:
+DE0-Nano-SoC hardware related to the FPGA portion comes with the following characteristics:
 * Altera Cyclone V SE 5CSEMA4U23C6N device
 * Serial configuration device EPCS128
 * USB Blaster II onboard for programming; JTAG Mode
@@ -38,7 +38,7 @@ The HPS portion of the Cyclone V IC is made up by MicroProcessor Unit (MPU), fla
 
 
 ## Hardware
-In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the following characteristics:
+DE0-Nano-SoC hardware related to the HPS portion comes with the following characteristics:
 * 925 MHz Dual core ARM Cortex A9 processor
 * 1GB DDR3 SDRAM (32-bit data bus)
 * 1 Gigabit Ethernet PHY with RJ45 connector
@@ -53,6 +53,7 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 ***
 
 # DE0-Nano-SoC Development Kit Software Resources
+This kit comes with a CD-ROM with basic tools for starting. From this tools the Golden Hardware Reference System (GHRD) will be used. As it a basic system that already has the connections between the FPGA and the HPS in hardware description language. These resources can be found in the following pages.
 
 * [Resources - DE0-Nano-SoC Kit/Atlas-SoC Kit](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4)
 * [DE0-Nano-SoC - CD-ROM Downloads](http://download.terasic.com/downloads/cd-rom/de0-nano-soc/)
