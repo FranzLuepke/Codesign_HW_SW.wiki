@@ -47,3 +47,6 @@ In the "Installing Intel SoC FPGA Embedded Development Suite Standard Edition 19
 
 10. In the **Installation Complete** window you can decide to install "DS-5" by selecting "Launch DS-5 installation" and then click "Finish".
 > IMG
+
+# Relevant Links
+* [Altera SoC Embedded Design Suite User Guide](https://www.intel.co.jp/content/dam/altera-www/global/ja_JP/pdfs/literature/ug/ug_soc_eds.pdf)
