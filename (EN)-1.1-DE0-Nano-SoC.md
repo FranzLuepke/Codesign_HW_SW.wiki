@@ -57,7 +57,7 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 
 ***
 
-## Additional Resources and References
+# Relevant Links
 ### FPGA
 * [What is an FPGA? - Intel](https://www.intel.com/content/www/us/en/products/details/fpga/resources/overview.html)
 * [FPGA vs. GPU for Deep Learning](https://www.intel.com/content/www/us/en/artificial-intelligence/programmable/fpga-gpu.html)
@@ -67,3 +67,6 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 * [¿Qué es FPGA?](https://academy.bit2me.com/que-es-fpga/)
 * [Qué es un FPGA: características y utilidad de este tipo de componente](https://hardzone.es/reportajes/que-es/fpga-caracteristicas-utilidad/)
 ### HPS
+* 
+### Cyclone V
+* [Cyclone V Device Handbook: Volume 1: Device Interfaces and Integration](https://www.intel.com/content/www/us/en/programmable/documentation/sam1403481100977.html)
