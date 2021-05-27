@@ -1,6 +1,10 @@
 The Linux kernel is a free and open-source, monolithic, modular, multitasking and Unix-like operating system kernel.
 
----
+***
+
+# Root File System (rootfs)
+
+
 
 # Kernel space and User space
 A module runs in the kernel space and applications run in the user space.
@@ -23,3 +27,7 @@ cd /root/<your-module-path>
 
 * Check your modules printk log:
 `tail -30 /var/log/kern.log`
+
+# Additional links
+* [Chapter 3. The Root Filesystem](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03.html#purpose2)
+* [3.2. The root filesystem](https://tldp.org/LDP/sag/html/root-fs.html)
