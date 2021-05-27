@@ -1,3 +1,12 @@
+# Prerequisites
+The following is a list of the concepts that should be familiar to the reader and that will no be explained in this Wiki.
+* Basic bash commands.
+* Basic knowledge of digital systems.
+* Hardware Description Languages (HDL) - _Verilog_ will be used in this guide.
+* C/C++ programming language.
+* Basic concepts of make y Makefile
+
+
 # [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-DE0-Nano-SoC)
 
 The DE0-Nano-SoC board is based on the Cyclone V, which are low-power consumption, low-cost, high-speed and high-bandwidth IC devices integrating an FPGA device with an embedded HPS ARM processor enabling its use in different kinds of projects.
