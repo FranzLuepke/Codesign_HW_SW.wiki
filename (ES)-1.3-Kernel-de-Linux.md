@@ -29,5 +29,8 @@ cd /root/<your-module-path>
 `tail -30 /var/log/kern.log`
 
 # Additional links
+## Linux Kernel
+[Is Linux an Operating System or a Kernel?](https://www.fosslinux.com/42926/is-linux-an-operating-system-or-a-kernel.htm)
+## Root File System (rootfs)
 * [Chapter 3. The Root Filesystem](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03.html#purpose2)
 * [3.2. The root filesystem](https://tldp.org/LDP/sag/html/root-fs.html)
