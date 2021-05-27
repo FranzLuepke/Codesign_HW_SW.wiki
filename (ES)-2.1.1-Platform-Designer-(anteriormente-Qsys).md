@@ -58,3 +58,9 @@ Useful to work with IP Components that can be integrated to the _System Contents
 ## Hierarchy
 
 This tab allows for a hierarchical view od the components, signals and connections in the system.
+
+***
+
+# Relevant Links
+* [Platform Designer - Intel® Quartus® Prime Pro Edition
+User Guide](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qpp-platform-designer.pdf)
