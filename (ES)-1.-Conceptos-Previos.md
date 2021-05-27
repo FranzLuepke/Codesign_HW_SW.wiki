@@ -1,3 +1,4 @@
+# Prerequisites
 The following is a list of the concepts that should be familiar to the reader and that will no be explained in this Wiki.
 * Basic bash commands.
 * Basic knowledge of digital systems.
