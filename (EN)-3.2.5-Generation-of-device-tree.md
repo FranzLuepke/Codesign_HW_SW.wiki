@@ -2,11 +2,11 @@
 
   * Go to SoC EDS installation folder.
     ```bash
-    `cd ~/intelFPGA/19.1/embedded/`
+    cd ~/intelFPGA/19.1/embedded/
     ```
   * Run the embedded_command_shell bash file.
     ```bash
-    `./embedded_command_shell.sh`
+    ./embedded_command_shell.sh
     ```
 
   * Go to your projects folders.
