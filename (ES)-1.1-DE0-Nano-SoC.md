@@ -44,4 +44,15 @@ The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and 
 ***
 
 # Relevant Links
+### FPGA
+* [What is an FPGA? - Intel](https://www.intel.com/content/www/us/en/products/details/fpga/resources/overview.html)
+* [FPGA vs. GPU for Deep Learning](https://www.intel.com/content/www/us/en/artificial-intelligence/programmable/fpga-gpu.html)
+* [What Is an FPGA and Why Is It a Big Deal?](https://www.prowesscorp.com/what-is-fpga/)
+* [Intel® FPGAs & SoC FPGAs](https://www.intel.la/content/www/xl/es/products/details/fpga.html)
+* [Dispositivos FPGA Intel® y programables](https://www.intel.la/content/www/xl/es/products/programmable.html)
+* [¿Qué es FPGA?](https://academy.bit2me.com/que-es-fpga/)
+* [Qué es un FPGA: características y utilidad de este tipo de componente](https://hardzone.es/reportajes/que-es/fpga-caracteristicas-utilidad/)
+### HPS
+* 
+### Cyclone V
 * [Cyclone V Device Handbook: Volume 1: Device Interfaces and Integration](https://www.intel.com/content/www/us/en/programmable/documentation/sam1403481100977.html)
