@@ -1,4 +1,4 @@
-# Device Tree Generation
+# Generación de árbol de dispositivos
 
   * Go to SoC EDS installation folder.
     ```bash
