@@ -90,3 +90,6 @@ For additional information about boot options for the Cyclone V refer to the fol
 * [Booting Your Computer](https://openbookproject.net/courses/intro2ict/hardware/booting.html)
 ### Operating System
 * [What is Operating System? Explain Types of OS, Features and Examples](https://www.guru99.com/operating-system-tutorial.html)
+#### Ubuntu
+* [Chapter 1. Welcome to Ubuntu - 1.1. What is Ubuntu?](https://help.ubuntu.com/lts/installation-guide/s390x/ch01s01.html)
+* [Disponible Ubuntu 18.04 LTS, novedades y descarga](https://www.muylinux.com/2018/04/27/ubuntu-18-04-lts-novedades-descarga/)
