@@ -25,6 +25,7 @@ gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf
 
 Linux 4.9.78-ltsi
 
+[Index of /rootfs/eewiki/minfs](https://rcn-ee.com/rootfs/eewiki/minfs/)
 ## Root File System (rootfs)
 Ubuntu was chosen as the Root File System to work with, although other options as Angstrom.
 
