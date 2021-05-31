@@ -69,4 +69,4 @@ always @(posedge clock_clk, posedge reset_reset)
 ```verilog
 ```
 
-Return to [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2-Hardware-Configuration-and-Synthetization)
+Return to [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/[EN] 3.2-Hardware-Configuration-and-Synthetization)
