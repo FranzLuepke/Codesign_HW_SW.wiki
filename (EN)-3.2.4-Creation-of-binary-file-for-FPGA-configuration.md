@@ -5,6 +5,7 @@
 
 1. 
 
+***
 
 # Generation of raw binary file (.rbf)
 
@@ -56,6 +57,8 @@ In the _Convert Programming File_ window that pops up
 11. Click on _Close_ button.
 
 > IMG
+
+***
 
 # Relevant Links
 * [Compiling Hardware Design](https://rocketboards.org/foswiki/Documentation/GSRDCompileHardwareDesign)
