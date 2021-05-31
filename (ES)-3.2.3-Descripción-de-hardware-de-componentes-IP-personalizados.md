@@ -27,12 +27,26 @@ endmodule
 
 Write Verilog interface
 ```verilog
+always@(posedge clock_clk)
+	begin
+		if(reset_reset)
+			begin
+				conduit <= 32'd0;
+			end
+		else if(avs_s0_write)
+			begin
+				case (avs_s0_address)
+					1'b0    : conduit <= avs_s0_writedata;
+					default : conduit <= conduit;
+				endcase
+			end
+	end
 ```
 
-Read Verilog interface
 ```verilog
 ```
 
+Read Verilog interface
 ```verilog
 always @(posedge clock_clk, posedge reset_reset)
 	begin: AVALON_READ_INTERFACE
