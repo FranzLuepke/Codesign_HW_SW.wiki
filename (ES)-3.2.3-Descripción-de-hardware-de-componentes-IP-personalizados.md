@@ -46,8 +46,8 @@ always @(posedge clock_clk, posedge reset_reset)
 				if(avs_s0_read)
 					begin
 						case(avs_s0_address)
-							1'd0		:	returnvalue <= 32'h01010101;
-							default	:	returnvalue	<=	32'h0101010F;
+							1'd0	: returnvalue <= conduit;
+							default	: returnvalue <= 32'd0;
 						endcase
 						if(waitFlag == 1)
 							begin
