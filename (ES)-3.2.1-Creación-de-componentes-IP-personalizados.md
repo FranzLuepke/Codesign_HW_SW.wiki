@@ -1,6 +1,4 @@
-Platform Designer comes with an IP catalog which is also able of generating new IP components through a tool named the _Component Editor_. If you don't know what an IP component is you can refer to [1.7 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.7-Componentes-de-Propiedad-Intelectual-(IP-en-inglés)).
-
-Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
+Platform Designer comes with an IP catalog which is also able of generating new IP components through a tool named the _Component Editor_. If you don't know what an IP component is you can refer to [1.7 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Componentes-de-Propiedad-Intelectual-(IP-en-inglés)).
 
 ## How to add a new Verilog IP component
 
@@ -79,3 +77,6 @@ This method requires you to have a Verilog, VHDL or System Verilog file that met
 
 # Relevant Links
 * [Making Qsys Component](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/Making_Qsys_Components_15_0.pdf)
+
+
+Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
