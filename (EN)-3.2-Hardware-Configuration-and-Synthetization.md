@@ -2,8 +2,8 @@
 
 For this section it is important to know the following key concepts:
 
-* [1.3 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1.1-Platform-Designer-(formerly-Qsys))
-* [1.7 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.7-Intellectual-Property-(IP)-components)
+* [2.1.1 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1.1-Platform-Designer-(formerly-Qsys))
+* [1.6 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-components)
 
 
 # [3.2.1 Custom IP Component Creation](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2.1-Custom-IP-Component-Creation)
