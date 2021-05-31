@@ -2,7 +2,7 @@ Software applications to read from and write to the custom IP components.
 
 # [3.3.1 User space application](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-3.3.1-User-space-application)
 
-Using `/dev/mem`.
+Hardware modules can be accessed from user space by memory through `/dev/mem`, and only privileged users can do it. This way enables for many actions to be taken from user space, but many disvantages also arises, for example interrupts are not available, and the time response for these cases is to high.
 
 ***
 
