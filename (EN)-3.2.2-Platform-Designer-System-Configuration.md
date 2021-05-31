@@ -2,7 +2,7 @@ For the system to work with the FPGA through the HPS many configurations must be
 
 ## Key concepts used in this section
 
-* [1.3 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/1.3-Platform-Designer-(formerly-Qsys))
+* [2.1.1 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1.1-Platform-Designer-(formerly-Qsys))
 
 ***
 
