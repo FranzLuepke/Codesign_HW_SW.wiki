@@ -34,4 +34,4 @@ A new emergent window appear with the **Block Diagram** and **Parameters**:
 # Connecting Platform Designer IP Component
 
 
-Return to [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/3.2-Hardware-Configuration-and-Synthetization)
+Return to [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-3.2-Hardware-Configuration-and-Synthetization)
