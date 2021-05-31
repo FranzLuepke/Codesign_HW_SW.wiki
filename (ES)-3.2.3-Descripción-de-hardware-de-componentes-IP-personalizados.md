@@ -19,8 +19,8 @@ module avalon_module
 	input		[31:0]	conduit			// conduit.new_signal
 );
 	// ASSIGNS
-	assign	avs_s0_readdata	=	32'd0;
-	assign	waitrequest	=	(waitFlag && avs_s0_read);
+	assign			avs_s0_readdata	= 32'd0;
+	assign			waitrequest	= (waitFlag && avs_s0_read);
 endmodule
 ```
 
