@@ -43,9 +43,6 @@ always@(posedge clock_clk)
 	end
 ```
 
-```verilog
-```
-
 Read Verilog interface
 ```verilog
 always @(posedge clock_clk, posedge reset_reset)
@@ -71,5 +68,10 @@ always @(posedge clock_clk, posedge reset_reset)
 			end
 	end
 ```
+
+```verilog
+```
+
+
 
 Regresar a [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
