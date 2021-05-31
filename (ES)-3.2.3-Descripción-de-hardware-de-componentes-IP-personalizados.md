@@ -3,6 +3,7 @@ Managing the custom IP Component functionality is done by describing it using a 
 ```verilog
 ```
 
+Auto created Verilog module.
 ```verilog
 // avalon_module.v
 `timescale 1 ps / 1 ps
@@ -24,5 +25,37 @@ module avalon_module
 endmodule
 ```
 
+Write Verilog interface
+```verilog
+```
+
+Read Verilog interface
+```verilog
+```
+
+```verilog
+always @(posedge clock_clk, posedge reset_reset)
+	begin: AVALON_READ_INTERFACE
+		if(reset_reset == 1)
+			begin
+				waitFlag <= 1;
+			end
+		else
+			begin
+				waitFlag <= 1;
+				if(avs_s0_read)
+					begin
+						case(avs_s0_address)
+							1'd0		:	returnvalue <= 32'h01010101;
+							default	:	returnvalue	<=	32'h0101010F;
+						endcase
+						if(waitFlag == 1)
+							begin
+								waitFlag <= 0;
+							end
+					end
+			end
+	end
+```
 
 Regresar a [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
