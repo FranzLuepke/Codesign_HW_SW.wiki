@@ -5,14 +5,6 @@ This wiki is intended to introduce the concepts related to hardware-software cod
 
 ![Codesign Flow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Codesign_Flow.png)
 
-# Pasos para integrar el módulo de hardware module al software
-1. Crear componente IP (Archivo tcl y archivo fuente v).
-2. Conectar nuevo componente IP a los módulos de hardware y modificar el archivo princial v.
-3. Correr los scripts tcl y los archivos de síntesis.
-4. Escribir las aplicaciónes de espacio de usuario y kernel.
-5. Correr pruebas.
-
-
 ## Steps to integrate hardware module into software
 1. Create IP component. (tcl file and source v file)
 2. Connect new IP component to hardware modules and modify source v file.
