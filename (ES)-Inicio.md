@@ -2,7 +2,7 @@
 
 Este wiki introduce los conceptos relacionados al codiseño hardware-software usando el kit de desarrollo DE0-Nano-SoC y mostrar una metodología sencilla para seguir para implementar el sistema básico que unifica el hardware y el software. Aunque estos conceptos pueden ser de utilidad para el diseño en otras plataformas, el foco principal es el hardware encontrado en esta tarjeta.
 
-> DIAGRAMA
+![Codesign Flow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Codesign_Flow.png)
 
 # Pasos para integrar el módulo de hardware module al software
 1. Crear componente IP (Archivo tcl y archivo fuente v).
@@ -10,6 +10,8 @@ Este wiki introduce los conceptos relacionados al codiseño hardware-software us
 3. Correr los scripts tcl y los archivos de síntesis.
 4. Escribir las aplicaciónes de espacio de usuario y kernel.
 5. Correr pruebas.
+
+![Codesign Steps](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/HardwareSoftwareProcess.png)
 
 # Secciones principales de la guía
 
