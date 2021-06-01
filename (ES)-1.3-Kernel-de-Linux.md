@@ -2,6 +2,17 @@ The Linux kernel is a free and open-source, monolithic, modular, multitasking an
 
 ***
 
+# Some history
+
+Linux Kernel was created in the year 1991 by a finish student named Linux Torvald. Initially has intended to be a hobby, and an idea of free operating system, in contrast to MINIX licensing model, which Linus used in his university. Although the project started as free time project, the idea was appreciated by many developers and companies, that started to contribute to the project.
+
+
+***
+
+# Features
+
+***
+
 # Root File System (rootfs)
 The rootfs is...
 
