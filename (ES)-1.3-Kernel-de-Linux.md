@@ -11,6 +11,14 @@ Linux Kernel was created in the year 1991 by a finish student named Linux Torval
 
 # Features
 
+* Portable: Runs in many arquitectures.
+* Scalable: Runs from small devices to super computers.
+* Connectivity: Extense network support.
+* Secure: Code is reviewed by several experts.
+* Modular: Is possible to load only required modules, and even insert or remove at runtime.
+* Easy: Many resources available and existing code to study.
+
+
 ***
 
 # Root File System (rootfs)
