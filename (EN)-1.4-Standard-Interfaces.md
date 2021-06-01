@@ -37,7 +37,7 @@ The DE0-Nano SoC HPS has the following bridges:
 * Lightweight HPS-FPGA Bridge.
 * FPGA-HPS Bridge.
 
-![AXI_Bridge_Block](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/AXI_Bridge_Block.png)
+![AXI_Bridge_Block](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_4_Standard_Interfaces/AXI_Bridge_Block.png)
 
 ***
 
