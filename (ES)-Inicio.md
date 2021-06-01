@@ -17,18 +17,19 @@ Este wiki introduce los conceptos relacionados al codiseño hardware-software us
 
 ## [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
 
-
+This section focuses on the most relevant topics to understand for the codesign process to take place. Although other topics may be necessary, the topics in this section are not so commonly treated, for that reason a short, basic explanation and links to full detailed explanation are given in each of them.
 
 ## [2. Herramientas de software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Herramientas-de-software)
 
-
+To work with the DE0 Nano SoC appropiately some software is required and the environment needs to be appropiately set, this section aims to explain this important software, where to find the installers and how to install it.
 
 ## [3. Metodología](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.-Metodología)
 
-
+This section was divided into 3 main phases, configuration, hardware implementation (only the required for software) and software implementation.
 
 ## [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
+The Frequently Asked Question section considers many of the questions that may arise while working in the codesign process for the DE0 Nano SoC.
 
 # Most Relevant Links
 * [Building embedded Linux for the Terasic DE10-Nano (and other Cyclone V SoC FPGAs)](https://bitlog.it/20170820_building_embedded_linux_for_the_terasic_de10-nano.html)
