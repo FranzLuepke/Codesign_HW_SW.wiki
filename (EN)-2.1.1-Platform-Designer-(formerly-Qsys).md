@@ -16,7 +16,7 @@ Platform Designer is a tool found in Quartus that automatically creates logic in
 ***
 
 # Platform Designer Interface
-![Platform Designer Interface](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/QSYS.png)
+![Platform Designer Interface](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_1_1_Platform_Designer/QSYS.png)
 
 ## System Contents
 
