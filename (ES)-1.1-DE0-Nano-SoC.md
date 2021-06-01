@@ -10,7 +10,7 @@ The DE0-Nano-SoC board is based on the Cyclone V core fabric, which is a low-pow
 
 The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V devices, these are presented in the following block diagram. It is clearly shown which devices are connected to the FPGA and which ones to the HPS. Among these, memories, IO ports, ADC and an accelerometer are very important ones.
 
-![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
+![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_1_DE0_Nano_SoC/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
 
 ---
 
