@@ -1,7 +1,7 @@
 The **DE0-Nano-SoC Development Kit** is a powerful, versatile and small board, created by Altera (later bought by Intel) which comes with the neccessary devices and peripherals for most common applications. As it name states, this board uses Altera System-on-Chip (SoC) FPGA allowing for high re-configurability, high performance and low power system. To know more about the kit you can read the [DE0-Nano-SoC User Manual](https://www.terasic.com.tw/attachment/archive/941/DE0-Nano-SoC_User_manual.pdf). It is important to read this manual if you are not familiar with the board. Several things will not be explained in this manual, as it requires to much text that is already correctly written by its manufacturer. Explanations about this board in this guide are just to give a very general idea of its capabilities. A very similar similar board to this is the DE10-Nano, this later one, offers more capabilities (as video output, for example) and for further explanation [DE10 Nano Getting Start Guide](https://www.terasic.com.tw/cgi-bin/page/archive_download.pl?Language=English&No=1046&FID=1c19d1d50e0ee9b21678e881004f6d81) has an overview over it. For this guide **DE0-Nano-SoC** board was used, but most of the explanations should work correctly on the DE10-Nano also.
 
 
-![De0-Nano-SoC](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/DE0_Nano_SoC_Front.png)
+![De0-Nano-SoC](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_1_DE0_Nano_SoC/DE0_Nano_SoC_Front.png)
 
 The DE0-Nano-SoC board is based on the Cyclone V core fabric, which is a low-power consumption, low-cost, high-speed and high-bandwidth IC device integrating a powerful FPGA device and an embedded Dual-Core Cortex-A9 ARM Hard Processor System (HPS) enabling its use in different kinds of projects. These two are internally connected using a high-bandwidth interconnect backbone. For more information on this device,  [Intel Cyclone V Device Handbook](https://www.intel.co.jp/content/dam/altera-www/global/ja_JP/pdfs/literature/hb/cyclone-v/cyclone5_handbook.pdf) is a very extense and precise device manual, which covers all the essential things of this core. Also, [Altera Cyclone V Device Handbook](https://class.ece.uw.edu/371/peckol/doc/DE1_SoC/Datasheet/FPGA/cyclone5_handbook.pdf) explains the device in a different way.
 
@@ -10,7 +10,7 @@ The DE0-Nano-SoC board is based on the Cyclone V core fabric, which is a low-pow
 
 The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V devices, these are presented in the following block diagram. It is clearly shown which devices are connected to the FPGA and which ones to the HPS. Among these, memories, IO ports, ADC and an accelerometer are very important ones.
 
-![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
+![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_1_DE0_Nano_SoC/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
 
 ***
 
