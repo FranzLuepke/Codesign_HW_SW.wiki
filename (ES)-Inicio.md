@@ -10,9 +10,13 @@ Esta guía se basa en la implementación necesaria para conectar módulos de har
 
 ## User space app
 
+Por medio del uso de mmap es posible escribir a distintas partes de la memoria para conectarse al hardware a través de memoria virtual.
+
 ![User_space_app_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/User_space_app_block_diagram.png)
 
 ## Kernel space app
+
+Por medio de la implementación de drivers es posible escribir a distintas a componentes IP en la FPGA e interactuar de manera directa con el hardware.
 
 ![Kernel_space_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Kernel_space_block_diagram.png)
 
