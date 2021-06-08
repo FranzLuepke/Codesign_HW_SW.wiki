@@ -21,18 +21,22 @@ Por medio de la implementación de drivers es posible escribir a distintas a com
 ![Kernel_space_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Kernel_space_block_diagram.png)
 
 
+# Flujo de trabajo
+
+
+
+La metodología de codiseño se basa en los siguiente pasos a seguir para logar conectar el módulo de hardware hasta el usuario.
+
 ![Codesign Flow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Codesign_flow.png)
 
-# Pasos para integrar el módulo de hardware module al software
+Los siguientes son los pasos para integrar el módulo de hardware module al software:
 1. Crear componente IP (Archivo tcl y archivo fuente v).
 2. Conectar nuevo componente IP a los módulos de hardware y modificar el archivo princial v.
 3. Correr los scripts tcl y los archivos de síntesis.
 4. Escribir las aplicaciónes de espacio de usuario y kernel.
 5. Correr pruebas.
 
-# Flujo de trabajo
 
-La metodología de codiseño se basa en los siguiente pasos a seguir para logar conectar el módulo de hardware hasta el usuario.
 
 ![Codesign Steps](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/HardwareSoftwareProcess.png)
 
