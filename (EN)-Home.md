@@ -21,7 +21,7 @@ Por medio de la implementación de drivers es posible escribir a distintas a com
 ![Kernel_space_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Kernel_space_block_diagram.png)
 
 
-# Flujo de trabajo
+# Work flow
 
 La metodología de codiseño se basa en los siguiente pasos a seguir para logar conectar el módulo de hardware hasta el usuario.
 
@@ -32,8 +32,6 @@ La metodología de codiseño se basa en los siguiente pasos a seguir para logar 
 3. Run tcl scripts and synthetize files.
 4. Write userspace and kernelspace apps.
 5. Run tests.
-
-![Codesign Steps](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/HardwareSoftwareProcess.png)IMPORTANT DIAGRAM
 
 ***
 
