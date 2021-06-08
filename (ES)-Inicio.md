@@ -30,6 +30,10 @@ Por medio de la implementación de drivers es posible escribir a distintas a com
 4. Escribir las aplicaciónes de espacio de usuario y kernel.
 5. Correr pruebas.
 
+# Flujo de trabajo
+
+La metodología de codiseño se basa en los siguiente pasos a seguir para logar conectar el módulo de hardware hasta el usuario.
+
 ![Codesign Steps](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/HardwareSoftwareProcess.png)
 
 # Secciones principales de la guía
