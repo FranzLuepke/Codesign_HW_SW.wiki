@@ -59,10 +59,13 @@ In the "Installing Quartus Primer Lite Edition (Free) 19.1.0.670" window:
 
 
 7. Wait till the installation finishes.
-> IMG
+
+![Installation process](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/07%20-%20Installation%20process.png)
+![Installation ending](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/08%20-%20Installation%20ending.png)
 
 8. In the **Installation Complete** window you can decide to create shortcuts on the desktop by selecting "Create shortcuts on Desktop", choose "Launch Quartus Prime Lite Edition" and then click "Finish".
-> IMG
+
+![Installation complete](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/09%20-%20Installation%20complete.png)
 
 ## Licensing
 1. Open Quartus and then go to:
