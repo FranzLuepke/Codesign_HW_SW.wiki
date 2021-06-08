@@ -17,9 +17,13 @@ Platform Designer comes with an IP catalog which is also able of generating new 
 ![Component Editor](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/06%20-%20Component%20Editor.png)
 
 7. Click _Finish..._ to save your design.
-> IMG
+
+![New component](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/07%20-%20New%20component.png)
+
 8. Then in the new _Save Changes_ windows click on _Yes, Save_. A new tcl file should be created with the components name that you've chosen.
-> IMG
+
+![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/08%20-%20Save%20changes.png)
+
 9. Search for the new IP component in the Project or Library Section at the _IP Catalog_ tab. If you filled the _Group_ field when creating a section with this name must have the newly created component.
 > IMG
 10. Chose your IP component and click on _Edit..._.
