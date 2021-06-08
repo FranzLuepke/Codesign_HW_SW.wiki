@@ -36,10 +36,6 @@ Los siguientes son los pasos para integrar el módulo de hardware module al soft
 4. Escribir las aplicaciónes de espacio de usuario y kernel.
 5. Correr pruebas.
 
-
-
-![Codesign Steps](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/HardwareSoftwareProcess.png)
-
 # Secciones principales de la guía
 
 ## [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
