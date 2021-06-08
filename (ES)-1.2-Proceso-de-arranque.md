@@ -1,14 +1,14 @@
 # Introducción
 El proceso de arranque es la secuencia que sigue el sigue el sistema al ser encendido. Cada sistema tiene su propio proceso de arranque que depende del hardware, sistema operativo y la configuración requerida. Este proceso puede ser llevado a cabo desde muchos dispositivos llamados **dispositivos de arranque** (_boot devices_), como el disco duro, dispositivo USB, CD, o incluso desde una tarjeta SD.
 
-![BootTimeStagesForLinux](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_2_Boot_Stages/BootTimeStagesForLinux.png)
+![BootTimeStagesForLinux](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_Key_Concepts/1.2_Boot_Stages/BootTimeStagesForLinux.png)
 
 ---
 
 # Cyclone V Boot Flow
 There are different boot stages depending on the board, but the general boot stages are similar between boards. In this section we will analyze the Cyclone V boot flow. In this case, the _boot device_ is an SD card that can be inserted in the development board SD card slot. All these stages occur whenever the system is power up and lead to the FPGA configuration and HPS system startup. 
 
-![BootFlow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_2_Boot_Stages/BootFlow.png)
+![BootFlow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_Key_Concepts/1.2_Boot_Stages/BootFlow.png)
 
 ## Reset
 It begins when the reset state is released (for example at power up) and starts reading the reset exception address where the Boot ROM normally is.
