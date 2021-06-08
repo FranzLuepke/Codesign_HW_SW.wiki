@@ -38,25 +38,34 @@ In the Linux terminal:
 In the "Installing Quartus Primer Lite Edition (Free) 19.1.0.670" window:
 
 2. In the **Setup** window that appears click "Next >".
-> IMG
+
+![Setup](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/01%20-%20Setup.png)
 
 3. In the **License Agreement** window choose "I accept the agreement" and then click "Next >".
-> IMG
+
+![Agreement](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/02%20-%20Agreement.png)
 
 4. In the **Installation Directory** window choose your installation path (custom installation folder is recommend) and then click "Next >".
-> IMG
+
+![Path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03%20-%20Path.png)
 
 5. In the **Select Components** window choose "Quartus Prime Lite Edition (Free)", "Quartus Prime (includes Nios II EDS)", "ModelSim - Intel FPGA Starter Edition (Free)" and the desired devices (in this case "Cyclone IV" and "Cyclone V") and then click "Next >".
-> IMG
+
+![Components](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/04%20-%20Components.png)
 
 6. In the **Ready to Install** window check the information is rigth and then click "Next >".
-> IMG
+
+![Ready](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/05%20-%20Ready.png)
+
 
 7. Wait till the installation finishes.
-> IMG
+
+![Installation process](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/07%20-%20Installation%20process.png)
+![Installation ending](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/08%20-%20Installation%20ending.png)
 
 8. In the **Installation Complete** window you can decide to create shortcuts on the desktop by selecting "Create shortcuts on Desktop", choose "Launch Quartus Prime Lite Edition" and then click "Finish".
-> IMG
+
+![Installation complete](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/09%20-%20Installation%20complete.png)
 
 ## Licensing
 1. Open Quartus and then go to:
