@@ -4,7 +4,7 @@ Este wiki introduce los conceptos relacionados al codiseño hardware-software us
 
 # Hardware Software Codesign
 
-
+Esta guía se basa en la implementación necesaria para conectar módulos de hardware diseñados en una FPGA al espacio de usuario de Linux por 2 aproximaciones, una a través de la memoria y otra a través de módulos de kernel. Como se muestra en el siguiente diagrama.
 
 ![Hardware_software_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Hardware_software_block_diagram.png)
 
