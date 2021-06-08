@@ -58,9 +58,13 @@ From this step on there are several ways of configuring your IP components:
 
 # Using a template
 11. From the _Templates_ menu choose _Add Typical AXI4 Slave_.
-> IMG
+
+![Typical AXI4 Slave template](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2011%20-%20Typical%20AXI4%20Slave%20template.png)
+
 12. Go to the _Signals & Interfaces_ tab.
-> IMG
+
+![Signals and Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2012%20-%20Signals%20and%20Interfaces.png)
+
 13. See the newly created interfaces and signals, add more if you need.
 > IMG
 14. You can create a Conduit if you need to expose an input or output to the FPGA portion.
