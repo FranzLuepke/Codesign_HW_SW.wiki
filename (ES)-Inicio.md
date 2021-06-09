@@ -39,21 +39,21 @@ Los siguientes son los pasos para integrar el módulo de hardware module al soft
 
 ## [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
 
-This section focuses on the most relevant topics to understand for the codesign process to take place. Although other topics may be necessary, the topics in this section are not so commonly treated, for that reason a short, basic explanation and links to full detailed explanation are given in each of them.
+Esta sección se enfoca en los temas más relevantes para entender el proceso de codiseño hardware-software para el caso particular de la DE0 Nano SoC. Aunque otros temas pueden ser necesarios, los explicados en esta sección no son tan frecuentemente tratados, por esta razón, se da una explicación básicas, acompañada por links que contiene la explicación detallada para que pueda profundizar en ellos.
 
 ## [2. Herramientas de software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Herramientas-de-software)
 
-To work with the DE0 Nano SoC appropiately some software is required and the environment needs to be appropiately set, this section aims to explain this important software, where to find the installers and how to install it.
+Para poder trabajar con la tarjeta DE0 Nano SoC se requiere de software apropiado, y el ambiente debe de estar correctamente configurado. Esta sección habla sobre el software más importante, y sobre donde y como instalar cada uno de estos.
 
 ## [3. Metodología](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.-Metodología)
 
-This section was divided into 3 main phases, configuration, hardware implementation (only the required for software) and software implementation.
+Esta sección se divide en 3 fases principales, configuración, implementación de hardware (únicamente el requerido por el software) y la implementación de software.
 
 ## [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
-The Frequently Asked Question section considers many of the questions that may arise while working in the codesign process for the DE0 Nano SoC.
+La sección de preguntas más frecuentes considera muchas las preguntas que surgen al trabajar en proceso de codiseño para la tarjeta DE0 Nano SoC.
 
-# Most Relevant Links
+# Links más relevantes
 * [Building embedded Linux for the Terasic DE10-Nano (and other Cyclone V SoC FPGAs)](https://bitlog.it/20170820_building_embedded_linux_for_the_terasic_de10-nano.html)
 * [Embedded Linux Beginners Guide](https://rocketboards.org/foswiki/Documentation/EmbeddedLinuxBeginnerSGuide)
 * [Linux Device Drivers](https://bootlin.com/doc/books/ldd3.pdf)
