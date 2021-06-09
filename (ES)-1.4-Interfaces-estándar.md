@@ -1,11 +1,14 @@
-The Standard Interfaces are used in components to interface with Platform Designer interconnect. 
+Las interfaces estándar son usadas para interconectar los componentes IP en Platform Designer.
 
-Platform Designer supports the following standard interfaces:
-* Avalon Memory-Mapped (Avalon-MM)
-* Avalon Streaming Interface (Avalon-ST)
-* Arm Advanced Microcontroller Bus Architecture Advanced eXtensible Interface (Arm AMBA AXI)
+Platform Designer soporta las siguientes interfaces estándar:
 
-** Although Platform designer allows for 3 different standard interfaces, only Avalon-MM interface will be explained in this guide.
+\begin{itemize}
+    \item Avalon Memory-Mapped (Avalon-MM)
+    \item Avalon Streaming Interface (Avalon-ST)
+    \item Arm Advanced Microcontroller Bus Architecture Advanced eXtensible Interface (Arm AMBA AXI)
+\end{itemize}
+
+** Aunque Platform designer permite estas 3 diferentes interfaces estándar, solo se explicará la interfaz de Avalon-MM en esta guía.
 
 # Required signals
 
