@@ -8,4 +8,4 @@
 
 Welcome to the Codesign_HW_SW wiki!
 
-[English guide](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
+[English guide](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Guide-Home)
