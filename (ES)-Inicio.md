@@ -3,19 +3,19 @@
 
 Este wiki introduce los conceptos relacionados al codiseño hardware-software usando el kit de desarrollo DE0-Nano-SoC y mostrar una metodología sencilla para seguir para implementar el sistema básico que unifica el hardware y el software. Aunque estos conceptos pueden ser de utilidad para el diseño en otras plataformas, el foco principal es el hardware encontrado en esta tarjeta.
 
-# Hardware Software Codesign
+# Codiseño Hardware Software
 
 Esta guía se basa en la implementación necesaria para conectar módulos de hardware diseñados en una FPGA al espacio de usuario de Linux por 2 aproximaciones, una a través de la memoria y otra a través de módulos de kernel. Como se muestra en el siguiente diagrama.
 
 ![Hardware_software_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Hardware_software_block_diagram.png)
 
-## User space app
+## Aplicación de espacio de usuario
 
 Por medio del uso de mmap es posible escribir a distintas partes de la memoria para conectarse al hardware a través de memoria virtual.
 
 ![User_space_app_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/User_space_app_block_diagram.png)
 
-## Kernel space app
+## Aplicación de espacio de kernel
 
 Por medio de la implementación de drivers es posible escribir a distintas a componentes IP en la FPGA e interactuar de manera directa con el hardware.
 
