@@ -1,3 +1,4 @@
+[Tabla de contenidos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Tabla-de-contenidos)
 # Introducción
 
 Este wiki introduce los conceptos relacionados al codiseño hardware-software usando el kit de desarrollo DE0-Nano-SoC y mostrar una metodología sencilla para seguir para implementar el sistema básico que unifica el hardware y el software. Aunque estos conceptos pueden ser de utilidad para el diseño en otras plataformas, el foco principal es el hardware encontrado en esta tarjeta.
