@@ -1,4 +1,4 @@
-# What is an Intellectual Property (IP) component?
+# What is an Intellectual Property (IP) cores?
 
 An IP component is a custom user-defined hardware design block that is intended to be add to Platform Designer system.
 
