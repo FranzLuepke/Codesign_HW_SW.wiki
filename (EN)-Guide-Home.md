@@ -5,7 +5,7 @@ This wiki is intended to introduce the concepts related to hardware-software cod
 
 # Hardware Software Codesign
 
-Esta guía se basa en la implementación necesaria para conectar módulos de hardware diseñados en una FPGA al espacio de usuario de Linux por 2 aproximaciones, una a través de la memoria y otra a través de módulos de kernel. Como se muestra en el siguiente diagrama.
+This guide is based on the necessary steps to connect hardware moduels design in an FPGA to the user space through 2 approximations, one is from user space through the memory device and the other is from kernel space. The main focus of this guide is shown in the next image.
 
 ![Hardware_software_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Hardware_software_block_diagram.png)
 
@@ -39,9 +39,6 @@ La metodología de codiseño se basa en los siguiente pasos a seguir para logar 
 # Main Sections
 
 ## [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
-
-Esta sección se enfoca en los temas más relevantes para entender el proceso de codiseño hardware-software para el caso particular de la DE0 Nano SoC. Aunque otros temas pueden ser necesarios, los explicados en esta sección no son tan frecuentemente tratados, por esta razón, se da una explicación básicas, acompañada por links que contiene la explicación detallada para que pueda profundizar en ellos.
-
 
 This section focuses on the most relevant topics to understand for the codesign process to take place for the particular case of the DE0 Nano SoC Development Board. Although other topics may be necessary, the topics in this section are not so commonly treated, for that reason a short, basic explanation and links to full detailed explanation are given in each of them.
 
