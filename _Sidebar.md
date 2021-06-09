@@ -2,7 +2,7 @@
 
 ## Guía en español
 ### [Inicio de guía](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio-de-guía)
-#### [Tabla de contenidos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Tabla-de-contenidos)
+[Tabla de contenidos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Tabla-de-contenidos)
 * [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-DE0-Nano-SoC)
   * [1.2 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-Proceso-de-arranque)
