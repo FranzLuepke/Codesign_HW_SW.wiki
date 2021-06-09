@@ -31,7 +31,7 @@
 
 ## English guide
 ### [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
-[https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Table-of-contents](Table of contents)
+[Table of contents](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Table-of-contents)
 * [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-DE0-Nano-SoC)
   * [1.2 Boot Stages](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.2-Boot-Stages)
