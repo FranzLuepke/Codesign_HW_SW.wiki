@@ -38,7 +38,7 @@
   * [1.3 Linux Kernel](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.3-Linux-Kernel)
   * [1.4 Standard Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.4-Standard-Interfaces)
   * [1.5 Device Tree](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.5-Device-Tree)
-  * [1.6 Intellectual Property (IP) components](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-components)
+  * [1.6 Intellectual Property (IP) cores](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.6-Intellectual-Property-(IP)-cores)
 * [2. Software Tools](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.-Software-Tools)
   * [2.1 Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1-Quartus-Prime-Lite-19.1.0)
     * [2.1.1 Platform Designer (formerly Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-2.1.1-Platform-Designer-(formerly-Qsys))
