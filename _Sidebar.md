@@ -7,7 +7,7 @@
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-DE0-Nano-SoC)
   * [1.2 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-Proceso-de-arranque)
   * [1.3 Kernel de Linux](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Kernel-de-Linux)
-  * [1.4 Componentes de  Propiedad Intelectual (IP)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.4-Componentes-de-Propiedad-Intelectual-(IP))
+  * [1.4 Núcleos de Propiedad Intelectual (IP)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.4-Núcleos-de-Propiedad-Intelectual-(IP))
   * [1.5 Interfaces estándar](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.5-Interfaces-estándar)
   * [1.6 Árbol de dispositivos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Árbol-de-dispositivos)
 * [2. Herramientas de software](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.-Herramientas-de-software)
