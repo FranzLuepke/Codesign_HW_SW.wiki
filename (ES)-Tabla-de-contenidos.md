@@ -1,6 +1,6 @@
 # [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki)
 
-### [Inicio de guía](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio-de-guía)
+## [Inicio de guía](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio-de-guía)
 * [1. Conceptos Previos](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.-Conceptos-Previos)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.1-DE0-Nano-SoC)
   * [1.2 Proceso de arranque](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.2-Proceso-de-arranque)
