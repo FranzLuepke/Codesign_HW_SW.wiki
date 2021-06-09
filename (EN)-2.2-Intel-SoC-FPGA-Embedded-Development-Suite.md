@@ -28,25 +28,36 @@ chmod +x SoCEDSProSetup-19.1.0.240-linux.run
 In the "Installing Intel SoC FPGA Embedded Development Suite Standard Edition 19.1.0.670":
 
 4. In the main **Setup** window that appears click "Next >".
-> IMG
+
+![Setup](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/01%20-%20Setup.png)
 
 5. In the **License Agreement** window choose "I accept the agreement" and then click "Next >".
-> IMG
+
+![Agreement](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/02%20-%20Agreement.png)
 
 6. In the **Installation Directory** window choose your installation path (custom installation folder is recommend) and then click "Next >".
-> IMG
+
+![Path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/03%20-%20Path.png)
 
 7. In the **Select Components** window choose "Intel SoC FPGA Embedded Development Suite Standard" and "Quartus Prime Programmer and Tools" and then click "Next >".
-> IMG
+
+![Components](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/04%20-%20Components.png)
 
 8. In the **Ready to Install** window check the information is rigth and then click "Next >".
-> IMG
+
+![Ready](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/05%20-%20Ready.png)
 
 9. Wait till the installation finishes.
-> IMG
+
+![Start installation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/06%20-%20Start%20installation.png)
+
+![Installation process](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/07%20-%20Installation%20process.png)
+
+![Installation ending](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/08%20-%20Installation%20ending.png)
 
 10. In the **Installation Complete** window you can decide to install "DS-5" by selecting "Launch DS-5 installation" and then click "Finish".
-> IMG
+
+![Installation complete](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.2_SoC_EDS/09%20-%20Installation%20complete.png)
 
 # Relevant Links
 * [Altera SoC Embedded Design Suite User Guide](https://www.intel.co.jp/content/dam/altera-www/global/ja_JP/pdfs/literature/ug/ug_soc_eds.pdf)
