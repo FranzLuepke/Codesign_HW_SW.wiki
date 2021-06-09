@@ -30,7 +30,7 @@
 * [Preguntas más frecuentes](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/Preguntas-más-frecuentes)
 
 ## English guide
-### [Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Home)
+### [Guide Home](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Guide-Home)
 [Table of contents](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-Table-of-contents)
 * [1. Key Concepts](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.-Key-Concepts)
   * [1.1 DE0 Nano SoC](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-1.1-DE0-Nano-SoC)
