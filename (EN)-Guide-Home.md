@@ -11,20 +11,20 @@ This guide is based on the necessary steps to connect hardware moduels design in
 
 ## User space app
 
-Por medio del uso de mmap es posible escribir a distintas partes de la memoria para conectarse al hardware a través de memoria virtual.
+Using _mmap_ it is possible to write to different parts of the memory to be able to connect to hardware through virtual memory.
 
 ![User_space_app_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/User_space_app_block_diagram.png)
 
 ## Kernel space app
 
-Por medio de la implementación de drivers es posible escribir a distintas a componentes IP en la FPGA e interactuar de manera directa con el hardware.
+By implementeing drivers it is possible to write to different IP components in the FPGA and to interact in a straigh way with hardware.
 
 ![Kernel_space_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Kernel_space_block_diagram.png)
 
 
 # Work flow
 
-La metodología de codiseño se basa en los siguiente pasos a seguir para logar conectar el módulo de hardware hasta el usuario.
+Codesign work flow is based on the following steps to follow in order to connect hardware module up to the user.
 
 ![Codesign Flow](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Codesign_flow.png)
 
