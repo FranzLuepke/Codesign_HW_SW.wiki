@@ -2,7 +2,7 @@
 
 ¡Bienvenido a la wiki de Codesign_HW_SW!
 
-[Guía en español](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio)
+[Guía en español](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-Inicio-de-guía)
 
 # English guide
 
