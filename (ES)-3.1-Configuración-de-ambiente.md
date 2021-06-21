@@ -5,7 +5,6 @@ In order to work with the DE0 Nano SoC development board from you host computer 
 To work in the codesign process the following programs are required:
   * [Quartus Prime Lite 19.1.0](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0)
   * [Intel SoC FPGA Embedded Development Suite](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.2-Intel-SoC-FPGA-Embedded-Development-Suite)
-  * [Arm* Development Studio for Intel® SoC FPGA](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.3-Arm*-Development-Studio-for-Intel%C2%AE-SoC-FPGA)
 
 # Hardware configuration
 
