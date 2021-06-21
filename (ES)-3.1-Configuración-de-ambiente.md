@@ -15,10 +15,14 @@ To work in the codesign process the following programs are required:
   * Host computer.
   * Ethernet cable.
 
-# Software required
+## Connection
 
-  * Quartus Prime Lite Edition
-  * SoC EDS
+1. Insert microSD in the DE0 Nano SoC.
+2. Connect the board to the router as shown above and connect your host computer (by ethernet cable or WiFi).
+![Ethernet _Setup](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.1_Ambient_Configuration/Ethernet%20_Setup.png)
+3. Plug the power supply adapter to the DE0 Nano SoC
+4. Plug in the adapter to the wall.
+
 
 # Cross compilers
 To have a better and efficient environment to work cross compilation plays an importante role for embedded design.
