@@ -1,12 +1,13 @@
-For the system to work with the FPGA through the HPS many configurations must be done. Fortunately, most of them are already set if you are basing your project on the **GHRD** project, which gives a basic connection system between FPGA and HPS. This system is ready to connect new IP (custom or not) components. You can refer to [1.6 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Componentes-de-Propiedad-Intelectual-(IP-en-inglés)) for more information. If you already created your custom IP components (found on [3.2.1 Creación de componentes IP personalizados](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Creación-de-componentes-IP-personalizados)) you can add them and connect them to your system. This section will explain how this process is done.
+Para que el sistema funcione con la FPGA a través del HPS deben existir una gran cantidad de configuraciones. Afortunadamente, la mayoría de estas configuraciones ya están hechas en el proyecto de referencia **GHRD**, el cual provee de una conexión básica entre la FPGA y el HPS. Este sistema viene listo para que nuevos componentes IP puedan ser incluidos y creados. Se puede refiere a [1.6 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Componentes-de-Propiedad-Intelectual-(IP-en-inglés))
+para mayor información. Si ya creó un componente IP personalizado (encontrado en [3.2.1 Creación de componentes IP personalizados](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Creación-de-componentes-IP-personalizados)) puede agregarlo y conectarlo al sistema. Esta sección explica como se hace este proceso.
 
-## Key concepts used in this section
+## Conceptos clave usados en esta sección
 
 * [2.1.1 Platform Designer (anteriormente Qsys)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1.1-Platform-Designer-(anteriormente-Qsys))
 
 ***
 
-# GHRD Platform Designer basic components
+# Componentes básico de GHRD Platform Designer
 
 * hps_0
 * hps_only_master
@@ -19,7 +20,7 @@ For the system to work with the FPGA through the HPS many configurations must be
 
 ***
 
-# Adding new Platform Designer IP Component
+# Agregando nuevos componentes IP a Platform Designer
 
 In Platform Designer main window:
 1. In the IP Catalog tab search the desired IP Component and selected it.
