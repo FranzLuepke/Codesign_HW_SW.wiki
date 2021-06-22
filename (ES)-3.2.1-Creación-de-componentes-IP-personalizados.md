@@ -34,7 +34,7 @@ From this step on there are several ways of configuring your IP components:
   * Using a template
   * With a Verilog, VHDL or System Verilog existing file
 
-# Manual Creation of signals
+<!--- # Manual Creation of signals
 11. In the new opened window go to the _Signals & Interfaces_ tab.
 > IMG
 12. In the container below _Name_ click on <<add interface>> and select _Clock Input_.
@@ -61,6 +61,7 @@ From this step on there are several ways of configuring your IP components:
 > IMG
 21. Name your reset signal as you desire (reset is a good choice).
 > IMG
+--->
 
 # Using a template
 11. From the _Templates_ menu choose _Add Typical AXI4 Slave_.
