@@ -23,7 +23,7 @@ Platform Designer viene con un catálogo IP catalog que es capaz de generar nuev
 
 ![Component Editor](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/06%20-%20Component%20Editor.png)
 
-7. Haga click _Finish..._ para guardar su diseño.
+7. Haga click en _Finish..._ para guardar su diseño.
 
 ![New component](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/07%20-%20New%20component.png)
 
@@ -31,15 +31,18 @@ Platform Designer viene con un catálogo IP catalog que es capaz de generar nuev
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/08%20-%20Save%20changes.png)
 
-9. Busque el nuevo component IP component en la sección Project or Library Section at the _IP Catalog_ tab. If you filled the _Group_ field when creating a section with this name must have the newly created component.
-> IMG
-10. Chose your IP component and click on _Edit..._.
-> IMG
+9. Busque el nuevo component IP component en la sección librería del _IP Catalog_. Si llenó el campo de _Group_ su componente debe de estar dentro de un menú con ese nombre.
 
-From this step on there are several ways of configuring your IP components:
-  * Manual Creation of signals
-  * Using a template
-  * With a Verilog, VHDL or System Verilog existing file
+
+
+10. Escoja su componente y haga click en _Edit..._.
+
+Para este paso hay varias formas de configurar su componente IP:
+  * Creación manual de señales.
+  * Usando una plantilla
+  * Con un archivo existente the Verilog, VHDL o System Verilog.
+
+En esta guía usaremos una plantilla por ser el método más rápido, fácil y que requiere menos experiencia.
 
 <!--- # Manual Creation of signals
 11. In the new opened window go to the _Signals & Interfaces_ tab.
