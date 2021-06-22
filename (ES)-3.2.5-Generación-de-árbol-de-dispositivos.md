@@ -1,6 +1,6 @@
 # Generación de árbol de dispositivos
 
-  * Go to SoC EDS installation folder.
+  * Go to SoC EDS installation folder (The following works if you leave the default installation path).
     ```bash
     cd ~/intelFPGA/19.1/embedded/
     ```
@@ -27,7 +27,7 @@
     dtc -I dts -O dtb -o soc_system.dtb soc_system.dts
     ```
 
-  * Copy dtb file to your SD card (For this case the project was cloned in Home). This can be done from terminal or you can manually copy it with the file explorer
+  * Copy dtb file to your SD card (For this case the project was cloned in Home). This can be done from terminal or you can manually copy it with the file explorer.
 
     ```bash
     cp ~/Codesign_HW_SW/Quartus_Files/soc_system.dtb <your-SD-card-FAT32-partition>
