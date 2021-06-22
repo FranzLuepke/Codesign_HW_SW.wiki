@@ -1,8 +1,8 @@
-The device tree is a data structure that describes the hardware components of a system in order for the operating system's kernel to get to know, use and manage them. Among this includes the CPUs, memories, buses and peripherals. With this data the same kernel can support many hardware variations. This feature is very useful when the hardware is synthetized in an FPGA.
+Un árbol de dispositivo es una estuctura de datos que describe los componentes de hardware de un sistema para que el kernel del sistema operativo los conozca y maneje. Entre estos está la CPU, memorias, buses de datos y periféricos. Con estos datos el mismo kernel puede soportar muchas variaciones de hardware. Esta característica es muy útil cuando el hardware es sintetizado en una FPGA.
 
-# Device Tree Generator Tool
+# Generador de árboles de dispositivos (Device Tree Generator Tool)
 
-The Device Tree Generator tool is part of Altera SoC EDS and is used to create device trees for SoC systems that contain FPGA designs created using Qsys. The generated Device Tree describes the HPS peripherals, selected FPGA Soft IP and also peripherals that are board dependent.
+El generador de árboles de dispositivos es un parte de Altera SoC EDS y es usado para crear árboles de dispositivos para sistemas SoC que contiene diseños de FPGA designs creados usando Qsys. El árbol de dispositivo generado describe los periféricos del HPS, Soft IP de la FPGA seleccionados y también periféricos que son dependientes de la tarjeta.
 
 
 The Device Tree Generator (sopc2dts) is an Open Source Java program initially used by the NIOS community to create Device Trees for Linux running on NIOS II processors.
