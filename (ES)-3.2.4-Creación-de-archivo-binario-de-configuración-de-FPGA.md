@@ -3,60 +3,73 @@
 
 # Generating SRAM Object File (.sof)
 
-1. 
+1. Open Quartus Prime Lite
+
+2. Go to _File_ > _Open Project_.
+
+### In the _Open Project_ window.
+3. Go to the your Quartus project path
+
+
+4. Select the .qpf project file.
+
+
+5. Press _Open_ button.
+
+
+6. Go to _Processing_ > _Start Compilation_ to synthetize the FPGA hardware.
+
+
+7. Wait till the synthetization ends (This process may take several minutes).
+
+
+8. Check that the SOF file was created.
+
 
 ***
 
 # Generation of raw binary file (.rbf)
 
-1. Open Quartus
+1. Open Quartus Prime Lite
 
-> IMG
 
 2. Open the project. (The .sof file must be generated, if not, follow the steps in the previous section "Generating SRAM Object File (.sof)").
 
-> IMG
 
-3. Go to _File_ > _Convert Programming Files..._
+3. Go to _File_ > _Convert Programming Files..._.
 
-> IMG
 
-In the _Convert Programming File_ window that pops up
-4. Select _Raw Binary File (.rbf)_ in the _Programming file type:_ parameter from the _Output programming file_ section.
+4. A new emergent window named _Convert Programming File_ is opened.
 
-> IMG
 
-5. Select _Passive Parallel x16_ in the _Mode:_ parameter from the _Output programming file_ section.
+### In the _Convert Programming File_ window
+5. Select _Raw Binary File (.rbf)_ in _Programming file type:_ from the _Output programming file_ section.
 
-> IMG
 
-6. Select <your-output-file-path> in the _File name:_ parameter from the _Output programming file_ section.
+6. Select _Passive Parallel x16_ in _Mode:_.
 
-> IMG
 
-6. Select SOF Data from the list in the _Input files to convert_ section.
+7. Choose a name for the file in _File name:_ (soc_system.rbf is recommended).
 
-> IMG
 
-7. Press _Add File..._ button.
+8. Select _SOF Data_ item from the files list in the _Input files to convert_ section.
 
-> IMG
 
-8. Search and select the .sof file in the _Select Input File_ window that pops up.
+9. Then press the _Add File..._ button.
 
-> IMG
+### In the _Select Input File_ window
+10. Choose the SOF file that was created in the synthetization.
 
-9. Click on _Generate_ button.
 
-> IMG
+11. Press _Open_ button.
 
-10. Click _Ok_ button in the window that pops up.
 
-> IMG
+### In the _Convert Programming File_ window
+12. Press the _Generate_ button in the _Convert Programming File_ window.
 
-11. Click on _Close_ button.
 
-> IMG
+13. Press the _Close_ button to end.
+
 
 ***
 
