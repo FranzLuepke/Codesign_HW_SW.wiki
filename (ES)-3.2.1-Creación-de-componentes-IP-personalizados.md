@@ -1,19 +1,24 @@
 Platform Designer viene con un catálogo IP catalog que es capaz de generar nuevos components por medio de una herramientas llamada _Component Editor_. Si no conoce el término de componente IP puede referirse a la sección 
 [1.6 Componentes de  Propiedad Intelectual (IP en inglés)](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.6-Componentes-de-Propiedad-Intelectual-(IP-en-inglés)).
 
+## Abrir Platform Designer
+
+1. Ir a _Tools_ > _Platform Designer_.
+
+![03_Open_Platform_Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/03_Open_Platform_Designer.png)
+
+2. Cuando aparezca la ventana de archivos, escoger el archivo .qsys del proyecto.
+
+![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
+
+
 ## How to add a new Verilog IP component
 
 1. [Abrir Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
 
 2. [Abrir proyecto de Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
 
-3. Abrir Platform Designer desde _Tools_ > _Platform Designer_.
-
-![03_Open_Platform_Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/03_Open_Platform_Designer.png)
-
-4. Cuando aparezca la ventana de archivos, escoger el archivo .qsys del proyecto.
-
-![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
+3. [Abrir Platform Designer]
 
 5. En la pestaña de _IP Catalog_ hacer click en el botón _New..._.
 
