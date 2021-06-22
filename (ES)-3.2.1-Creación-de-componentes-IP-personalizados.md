@@ -80,49 +80,91 @@ From this step on there are several ways of configuring your IP components:
 
 ![Conduit](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2014%20-%20Conduit.png)
 
+15. A new interface is added.
+
 ![New Conduit](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2015%20-%20New%20Conduit.png)
+
+16. Change the name of the new interface as desired.
 
 ![Change conduit name](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2016%20-%20Change%20conduit%20name.png)
 
+17. Associated a reset signal to the interface.
+
 ![Conduit reset signal](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2017%20-%20Conduit%20reset%20signal.png)
+
+18. Create a new conduit signal.
 
 ![Conduit new signal](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2018%20-%20Conduit%20new%20signal.png)
 
+19. Change the name of the new conduit signal as desired.
+
 ![Change signal name](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2019%20-%20Change%20signal%20name.png)
+
+20. Change the signal width as desired.
 
 ![Signal width](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2020%20-%20Signal%20width.png)
 
-15. Signals ready
+21. The signals must be now ready (add others if you need it).
 
 ![Signals ready](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2021%20-%20Signals%20ready.png)
 
+22. Create synthesis file from the signals and interfaces in the _File_ window.
+
 ![Create synthesis file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2022%20-%20Create%20synthesis%20file.png)
+
+23. A new emergent window appear to create the HDL template.
 
 ![Create HDL](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2023%20-%20Create%20HDL.png)
 
+24. Choose your destination path.
+
 ![Change HDL path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2024%20-%20Change%20HDL%20path.png)
+
+25. You can open the file explorer to choose your file desination.
 
 ![Open window](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2025%20-%20Open%20window.png)
 
+26. Save you HDL file.
+
 ![New path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2026%20-%20New%20path.png)
+
+27. Finish the IP component design by clicking on _Finish..._.
 
 ![Finish](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2027%20-%20Finish.png)
 
+28. Save the changes.
+
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2028%20-%20Save%20changes.png)
+
+29. A new window showing the saving process appears.
 
 ![Saving](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2029%20-%20Saving.png)
 
+30. After returning to Platform Designer main window click on _Add..._ from the _IP Catalog_ tab.
+
 ![Add](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2030%20-%20Add.png)
+
+31. A new window for adding component appears (configure if parameters where added to IP design).
 
 ![Add window](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2031%20-%20Add%20window.png)
 
+32. A new disconnect component appears in the _System Contents_ tab.
+
 ![New IP added](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2032%20-%20New%20IP%20added.png)
+
+33. Make the desired conections.
 
 ![Interconnect](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2033%20-%20Interconnect.png)
 
+34. Export your _Conduit_ signals by double clicking in the _Export_ column from the _Conduit_ row.
+
 ![Exporting](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2034%20-%20Exporting.png)
 
+35. The _Conduit_ is succesfully exported.
+
 ![Exported](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Exported.png)
+
+
 
 ![Generation completed](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Generation%20completed.png)
 
