@@ -3,35 +3,35 @@ Platform Designer viene con un catálogo IP catalog que es capaz de generar nuev
 
 ## How to add a new Verilog IP component
 
-1. [Open Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
+1. [Abrir Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
 
-2. [Open Quartus Project](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
+2. [Abrir proyecto de Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
 
-3. Open Platform Designer from _Tools_ > _Platform Designer_.
+3. Abrir Platform Designer desde _Tools_ > _Platform Designer_.
 
 ![03_Open_Platform_Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/03_Open_Platform_Designer.png)
 
-4. When the file chooser windows prompt open your project's .qsys file.
+4. Cuando aparezca la ventana de archivos, escoger el archivo .qsys del proyecto.
 
 ![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
 
-5. On the _IP Catalog_ tab click on the _New..._ button.
+5. En la pestaña de _IP Catalog_ hacer click en el botón _New..._.
 
 ![05_New_IP](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/05_New_IP.png)
 
-6. In the new window fill the _Name:_, _Display name:_ and any other field you consider for your component's creation.
+6. En  la nueva ventana llenar los campos de _Name:_, _Display name:_ y cualquier otro campo que considere para su componente IP.
 
 ![Component Editor](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/06%20-%20Component%20Editor.png)
 
-7. Click _Finish..._ to save your design.
+7. Haga click _Finish..._ para guardar su diseño.
 
 ![New component](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/07%20-%20New%20component.png)
 
-8. Then in the new _Save Changes_ windows click on _Yes, Save_. A new tcl file should be created with the components name that you've chosen.
+8. En la nueva ventana de _Save Changes_ haga click en _Yes, Save_. Un nuevo archivo tcl debió crearse en la carpeta del proyecto con el nombre que escogió.
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/08%20-%20Save%20changes.png)
 
-9. Search for the new IP component in the Project or Library Section at the _IP Catalog_ tab. If you filled the _Group_ field when creating a section with this name must have the newly created component.
+9. Busque el nuevo component IP component en la sección Project or Library Section at the _IP Catalog_ tab. If you filled the _Group_ field when creating a section with this name must have the newly created component.
 > IMG
 10. Chose your IP component and click on _Edit..._.
 > IMG
