@@ -9,10 +9,10 @@
     ./embedded_command_shell.sh
     ```
 
-  * Go to your project folder.
+  * Go to your project folder (For this case the project was cloned in Home).
 
     ```bash
-    cd <your-project-folder>
+    cd ~/Codesign_HW_SW/Quartus_Files/
     ```
 
   * Create dts file based on your sopcinfo file.
