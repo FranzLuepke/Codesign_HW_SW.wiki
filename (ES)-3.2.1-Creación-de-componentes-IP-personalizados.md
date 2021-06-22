@@ -2,10 +2,10 @@ Platform Designer comes with an IP catalog which is also able of generating new 
 
 ## How to add a new Verilog IP component
 
-1. Open Quartus.
-> IMG
-2. Open your project.
-> IMG
+1. [Open Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
+
+2. [Open Quartus Project](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
+
 3. Open Platform Designer from _Tools_ > _Platform Designer_.
 > IMG
 4. When the file chooser windows prompt open your project's .qsys file.
