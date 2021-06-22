@@ -9,10 +9,10 @@
     ./embedded_command_shell.sh
     ```
 
-  * Go to your projects folders.
+  * Go to your project folder.
 
     ```bash
-    cd <your-projects-folder>
+    cd <your-project-folder>
     ```
 
   * Create dts file based on your sopcinfo file.
