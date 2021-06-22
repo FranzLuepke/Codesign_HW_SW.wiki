@@ -61,22 +61,31 @@ In the "Installing Quartus Primer Lite Edition (Free) 19.1.0.670" window:
 7. Wait till the installation finishes.
 
 ![Installation process](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/01_Installation/07%20-%20Installation%20process.png)
+
 ![Installation ending](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/01_Installation/08%20-%20Installation%20ending.png)
 
 8. In the **Installation Complete** window you can decide to create shortcuts on the desktop by selecting "Create shortcuts on Desktop", choose "Launch Quartus Prime Lite Edition" and then click "Finish".
 
 ![Installation complete](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/01_Installation/09%20-%20Installation%20complete.png)
 
-## Licensing
+<!--- ## Licensing
 1. Open Quartus and then go to:
   Tools > Options > License Setup
 2. Click the "Download License" button.
 > IMG
 3. Choose the "Connect to the Altera Self-Service Licensing Center" radio button and then "OK".
 > IMG
-4. Sign In
+4. Sign In --->
 
-## Open Quartus with terminal
+## Open Quartus
+
+### Open with shorcut
+
+1. Open _applications_ shorcut in the task bar.
+
+2. Search for _Quartus_ icon and press it.
+
+### Open with terminal
 
 ```bash
 ~/intelFPGA_lite/19.1/quartus/bin
@@ -86,28 +95,6 @@ In the "Installing Quartus Primer Lite Edition (Free) 19.1.0.670" window:
 ./quartus
 ```
 
-# Open Quartus Project
-
-1. Open Quartus Prime Lite with terminal or with the Quartus icon at applications menu.
-
-![01_Open_Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/01_Open_Quartus.png)
-
-2. Go to _File_ > _Open Project_.
-
-![02_Open_Project](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/02_Open_Project.png)
-
-### In the _Open Project_ window.
-3. Go to the your Quartus project path
-
-![03_Project_Path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/03_Project_Path.png)
-
-4. Select the .qpf project file.
-
-![04_Select_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/04_Select_File.png)
-
-5. Press _Open_ button.
-
-![05_Open_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/05_Open_File.png)
 
 ## USB Blaster/Blaster II
 [Using USB Blaster / USB Blaster II under Linux](https://rocketboards.org/foswiki/Documentation/UsingUSBBlasterUnderLinux)
@@ -121,3 +108,26 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6810", MODE="0666
 ```
 
 Taken from: [Intel FPGA Download Cable II User Guide](https://www.intel.com/content/www/us/en/programmable/documentation/iga1446847781805.html#iga1447182620464)
+
+# Open Quartus Project
+
+1. Open Quartus Prime Lite with terminal or with the Quartus icon at applications menu.
+
+![01_Open_Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03_Quartus_Project/01_Open_Quartus.png)
+
+2. Go to _File_ > _Open Project_.
+
+![02_Open_Project](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03_Quartus_Project/02_Open_Project.png)
+
+### In the _Open Project_ window.
+3. Go to the your Quartus project path
+
+![03_Project_Path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03_Quartus_Project/03_Project_Path.png)
+
+4. Select the .qpf project file.
+
+![04_Select_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03_Quartus_Project/04_Select_File.png)
+
+5. Press _Open_ button.
+
+![05_Open_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/2_Software_Tools/2.1_Quartus_Prime_Lite/03_Quartus_Project/05_Open_File.png)
