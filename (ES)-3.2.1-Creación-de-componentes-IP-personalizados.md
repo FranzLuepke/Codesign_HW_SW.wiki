@@ -7,7 +7,7 @@ Platform Designer viene con un catálogo IP catalog que es capaz de generar nuev
 
 2. [Abrir proyecto de Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
 
-3. [Abrir Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Creaci%C3%B3n-de-componentes-IP-personalizados#abrir-platform-designer)
+3. [Abrir Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1.1-Platform-Designer-(anteriormente-Qsys))
 
 4. En la pestaña de _IP Catalog_ hacer click en el botón _New..._.
 
