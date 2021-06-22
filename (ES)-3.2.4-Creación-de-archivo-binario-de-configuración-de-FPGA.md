@@ -1,7 +1,6 @@
 # Hardware Synthesis
 
-
-# Generating SRAM Object File (.sof)
+# Open Quartus Project
 
 1. Open Quartus Prime Lite
 
@@ -23,6 +22,10 @@
 5. Press _Open_ button.
 
 ![05_Open_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/05_Open_File.png)
+
+# Generating SRAM Object File (.sof)
+
+
 
 6. Go to _Processing_ > _Start Compilation_ to synthetize the FPGA hardware.
 
