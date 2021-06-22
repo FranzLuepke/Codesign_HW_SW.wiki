@@ -27,10 +27,10 @@
     dtc -I dts -O dtb -o soc_system.dtb soc_system.dts
     ```
 
-  * Copy dtb file to your SD card.
+  * Copy dtb file to your SD card (For this case the project was cloned in Home). This can be done from terminal or you can manually copy it with the file explorer
 
     ```bash
-    cp <your-projects-folder>/soc_system.dtb <your-SD-card-FAT32-partition>
+    cp ~/Codesign_HW_SW/Quartus_Files/soc_system.dtb <your-SD-card-FAT32-partition>
     ```
 
 # Relevant Links
