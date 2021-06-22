@@ -25,9 +25,9 @@
 
 # Generating SRAM Object File (.sof)
 
+1. Open Quartus and Quartus Project
 
-
-6. Go to _Processing_ > _Start Compilation_ to synthetize the FPGA hardware.
+2. Go to _Processing_ > _Start Compilation_ to synthetize the FPGA hardware.
 
 ![06_Start_Compilation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/06_Start_Compilation.png)
 
