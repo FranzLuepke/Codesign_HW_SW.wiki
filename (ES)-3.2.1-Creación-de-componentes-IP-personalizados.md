@@ -7,11 +7,17 @@ Platform Designer comes with an IP catalog which is also able of generating new 
 2. [Open Quartus Project](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
 
 3. Open Platform Designer from _Tools_ > _Platform Designer_.
-> IMG
+
+![03_Open_Platform_Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/03_Open_Platform_Designer.png)
+
 4. When the file chooser windows prompt open your project's .qsys file.
-> IMG
+
+![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
+
 5. On the _IP Catalog_ tab click on the _New..._ button.
-> IMG
+
+![05_New_IP](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/05_New_IP.png)
+
 6. In the new window fill the _Name:_, _Display name:_ and any other field you consider for your component's creation.
 
 ![Component Editor](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/06%20-%20Component%20Editor.png)
