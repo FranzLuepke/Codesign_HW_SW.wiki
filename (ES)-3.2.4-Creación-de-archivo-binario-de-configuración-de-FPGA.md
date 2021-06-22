@@ -1,6 +1,18 @@
-# Hardware Synthesis
+# Binary files
 
-# Generating SRAM Object File (.sof)
+## What are binary files?
+A binary file is a sequence of 0s and 1s (binary digits) that are saved into memory associated by a computer resource called a file. These aren't intended to be understand by a person, but rather by the hardware in a system, they mean a series of instructions that a computer must follow to complete a task.
+
+## For what are the binary files used?
+These are very important for computers and embedded systems, since they contain all the instructions for the hardware and are the base for the software.
+
+## SOF file and RBF file
+
+SOF stand for SRAM Object File and it contains the necessary data to initialize the FPGA with the hardware that was synthetized. RBF is another way of representing the FPGA initilization intended to be used from a flash memory for FPGA initialization. This file will lie on the SD card, and will configure the FPGA every time on boot.
+
+# Binary files generation
+
+## Generating SRAM Object File (.sof)
 
 1. [Open Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
 
@@ -18,7 +30,7 @@
 
 ***
 
-# Generation of raw binary file (.rbf)
+## Generation of raw binary file (.rbf)
 
 1. [Open Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
 
