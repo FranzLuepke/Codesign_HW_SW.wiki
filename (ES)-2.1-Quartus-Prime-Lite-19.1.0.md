@@ -88,7 +88,7 @@ In the "Installing Quartus Primer Lite Edition (Free) 19.1.0.670" window:
 
 # Open Quartus Project
 
-1. Open Quartus Prime Lite
+1. Open Quartus Prime Lite with terminal or with the Quartus icon at applications menu.
 
 ![01_Open_Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/01_Open_Quartus.png)
 
