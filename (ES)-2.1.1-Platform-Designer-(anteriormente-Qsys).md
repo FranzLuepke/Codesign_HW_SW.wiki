@@ -6,6 +6,23 @@ Platform Designer is a tool found in Quartus that automatically creates logic in
 
 ***
 
+# Abrir Platform Designer
+
+1. [Abrir Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus)
+
+2. [Abrir proyecto de Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
+
+3. Ir a _Tools_ > _Platform Designer_.
+
+![03_Open_Platform_Designer](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/03_Open_Platform_Designer.png)
+
+4. Cuando aparezca la ventana de archivos, escoger el archivo .qsys del proyecto.
+
+![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
+
+
+***
+
 # How to use Platform Designer
 
 1. Open Quartus Prime.
