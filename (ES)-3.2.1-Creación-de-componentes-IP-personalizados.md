@@ -138,68 +138,68 @@ En esta guía usaremos una plantilla por ser el método más rápido, fácil y q
 
 ![New path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2026%20-%20New%20path.png)
 
-27. Finish the IP component design by clicking on _Finish..._.
+27. Termine el diseño del componente IP haciendo click en _Finish..._.
 
 ![Finish](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2027%20-%20Finish.png)
 
-28. Save the changes by clicking on _Yes, Save_ option.
+28. Guarde los cambios haciendo click en _Yes, Save_.
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2028%20-%20Save%20changes.png)
 
-29. A new window showing the saving process appears.
+29. Una nueva ventana aparece mostrando el proceso de guardado.
 
 ![Saving](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2029%20-%20Saving.png)
 
-30. After returning to Platform Designer main window click on _Add..._ from the _IP Catalog_ tab.
+30. Al regresar a la ventana principal de _Platform Designer_ haga click en _Add..._ de la pestaña _IP Catalog_.
 
 ![Add](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2030%20-%20Add.png)
 
-31. A new window for adding component appears (configure if parameters where added to IP design).
+31. Una nueva ventana para agregar el componente aparece (configure los parámetros si hay en el diseño IP).
 
 ![Add window](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2031%20-%20Add%20window.png)
 
-32. A new disconnect component appears in the _System Contents_ tab.
+32. Un nuevo componente aparece desconectado en la pestaña de _System Contents_.
 
 ![New IP added](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2032%20-%20New%20IP%20added.png)
 
-33. Make the desired conections.
+33. Haga las conexiones deseadas.
 
 ![Interconnect](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2033%20-%20Interconnect.png)
 
-34. Export your _Conduit_ signals by double clicking in the _Export_ column from the _Conduit_ row.
+34. Exporte sus señales _Conduit_ haciendo doble click en la columna _Export_ de la fila _Conduit_.
 
 ![Exporting](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2034%20-%20Exporting.png)
 
-35. The _Conduit_ is succesfully exported.
+35. El _Conduit_ queda exportado a la FPGA.
 
 ![Exported](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Exported.png)
 
 
-36. If two components share the same address an error will appear. If no you can jum to step 39.
+36. Si dos componentes comparten la misma dirección aparecerá un error. Sino, puede saltar el paso 39.
 
 ![Base memory error](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2036%20-%20Base%20memory%20error.png)
 
-37. Assign new address manually, or automatically by going to _System_ > _Assign Base Addresses_.
+37. Asigne la nueva direeción manualmente, o automaticamente al ir a la opción _System_ > _Assign Base Addresses_.
 
 ![New base address](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2037%20-%20New%20base%20address.png)
 
-38. Save the system.
+38. Guarde el sistema.
 
 ![Save](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2038%20-%20Save.png)
 
-39. Then click on _Generate HDL..._ button.
+39. Haga click en _Generate HDL..._.
 
 ![Generate HDL](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2039%20-%20Generate%20HDL.png)
 
-40. Click on _Generate HDL..._.
+40. Haga click en _Generate_ en la nueva ventana.
 
 ![Generation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2040%20-%20Generation.png)
 
-41. A progress bar with messages will appear while generating.
+41. Una barra de progreso con mensajes aparecerá durante la generación.
 
 ![Generating](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2041%20-%20Generating.png)
 
-36. When the generation ends a message similar to the following will appear.
+36. Cuando la generación termine un mensaje similar al siguiente aparecerá.
 
 ![Generation completed](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Generation%20completed.png)
 
@@ -215,7 +215,7 @@ This method requires you to have a Verilog, VHDL or System Verilog file that met
 
 ***
 
-# Relevant Links
+# Links de importancia
 * [Making Qsys Component](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/Making_Qsys_Components_15_0.pdf)
 
-Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
+Retornar a [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
