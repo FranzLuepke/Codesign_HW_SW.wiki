@@ -18,29 +18,27 @@ Platform Designer viene con un catálogo IP catalog que es capaz de generar nuev
 
 2. [Abrir proyecto de Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-2.1-Quartus-Prime-Lite-19.1.0#open-quartus-project)
 
-3. [Abrir Platform Designer]
+3. [Abrir Platform Designer](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2.1-Creaci%C3%B3n-de-componentes-IP-personalizados#abrir-platform-designer)
 
-5. En la pestaña de _IP Catalog_ hacer click en el botón _New..._.
+4. En la pestaña de _IP Catalog_ hacer click en el botón _New..._.
 
 ![05_New_IP](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/05_New_IP.png)
 
-6. En  la nueva ventana llenar los campos de _Name:_, _Display name:_ y cualquier otro campo que considere para su componente IP.
+5. En  la nueva ventana llenar los campos de _Name:_, _Display name:_ y cualquier otro campo que considere para su componente IP.
 
 ![Component Editor](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/06%20-%20Component%20Editor.png)
 
-7. Haga click en _Finish..._ para guardar su diseño.
+6. Haga click en _Finish..._ para guardar su diseño.
 
 ![New component](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/07%20-%20New%20component.png)
 
-8. En la nueva ventana de _Save Changes_ haga click en _Yes, Save_. Un nuevo archivo tcl debió crearse en la carpeta del proyecto con el nombre que escogió.
+7. En la nueva ventana de _Save Changes_ haga click en _Yes, Save_. Un nuevo archivo tcl debió crearse en la carpeta del proyecto con el nombre que escogió.
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/08%20-%20Save%20changes.png)
 
-9. Busque el nuevo component IP component en la sección librería del _IP Catalog_. Si llenó el campo de _Group_ su componente debe de estar dentro de un menú con ese nombre.
+8. Busque el nuevo component IP component en la sección librería del _IP Catalog_. Si llenó el campo de _Group_ su componente debe de estar dentro de un menú con ese nombre.
 
-
-
-10. Escoja su componente y haga click en _Edit..._.
+9. Escoja su componente y haga click en _Edit..._.
 
 Para este paso hay varias formas de configurar su componente IP:
   * Creación manual de señales.
@@ -50,9 +48,9 @@ Para este paso hay varias formas de configurar su componente IP:
 En esta guía usaremos una plantilla por ser el método más rápido, fácil y que requiere menos experiencia.
 
 <!--- # Manual Creation of signals
-11. In the new opened window go to the _Signals & Interfaces_ tab.
+10. In the new opened window go to the _Signals & Interfaces_ tab.
 > IMG
-12. In the container below _Name_ click on <<add interface>> and select _Clock Input_.
+11. In the container below _Name_ click on <<add interface>> and select _Clock Input_.
 > IMG
 13. Name your clock interface as you desire (clock is a good choice).
 > IMG
@@ -79,78 +77,78 @@ En esta guía usaremos una plantilla por ser el método más rápido, fácil y q
 --->
 
 # Usando una plantilla
-11. Desde el menú de _Templates_ escoger _Add Typical AXI4 Slave_.
+10. Desde el menú de _Templates_ escoger _Add Typical AXI4 Slave_.
 
 ![Typical AXI4 Slave template](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2011%20-%20Typical%20AXI4%20Slave%20template.png)
 
-12. Ir a la pestaña _Signals & Interfaces_.
+11. Ir a la pestaña _Signals & Interfaces_.
 
 ![Signals and Interfaces](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2012%20-%20Signals%20and%20Interfaces.png)
 
-13. Ver las interfaces creadas y agregar nuevas de ser necesario.
+12. Ver las interfaces creadas y agregar nuevas de ser necesario.
 
 ![Address size](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2013%20-%20Address%20size.png)
 
-14. Puede crear una señal de _Conduit_ si necesita expoenr una entrada o salida a la FPGA.
+13. Puede crear una señal de _Conduit_ si necesita expoenr una entrada o salida a la FPGA.
 
 ![Conduit](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2014%20-%20Conduit.png)
 
-15. Crear una nueva interfaz de tipo _Conduit_.
+14. Crear una nueva interfaz de tipo _Conduit_.
 
 ![New Conduit](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2015%20-%20New%20Conduit.png)
 
-16. Cambiar el nombre de la nueva interfaz creada.
+15. Cambiar el nombre de la nueva interfaz creada.
 
 ![Change conduit name](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2016%20-%20Change%20conduit%20name.png)
 
-17. Asociar una señal de reset a la interfaz.
+16. Asociar una señal de reset a la interfaz.
 
 ![Conduit reset signal](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2017%20-%20Conduit%20reset%20signal.png)
 
-18. Crear una nueva señal _Conduit_.
+17. Crear una nueva señal _Conduit_.
 
 ![Conduit new signal](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2018%20-%20Conduit%20new%20signal.png)
 
-19. Cambiar el nombre de la nueva señal _Cnduit_ como desee.
+18. Cambiar el nombre de la nueva señal _Cnduit_ como desee.
 
 ![Change signal name](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2019%20-%20Change%20signal%20name.png)
 
-20. Cambiar el tamaño de la señal por el valor deseado.
+19. Cambiar el tamaño de la señal por el valor deseado.
 
 ![Signal width](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2020%20-%20Signal%20width.png)
 
-21. Las señales deben de estar listas ahora (agregue otras de requerirlo).
+20. Las señales deben de estar listas ahora (agregue otras de requerirlo).
 
 ![Signals ready](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2021%20-%20Signals%20ready.png)
 
-22. Crear el archivo de sintetización file a partir de las señales e interfaces en la pestaña de _File_.
+21. Crear el archivo de sintetización file a partir de las señales e interfaces en la pestaña de _File_.
 
 ![Create synthesis file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2022%20-%20Create%20synthesis%20file.png)
 
-23. Una nueva ventana emergente aparece para crear la plantilla HDL.
+22. Una nueva ventana emergente aparece para crear la plantilla HDL.
 
 ![Create HDL](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2023%20-%20Create%20HDL.png)
 
-24. Escoja la ubicación de destino.
+23. Escoja la ubicación de destino.
 
 ![Change HDL path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2024%20-%20Change%20HDL%20path.png)
 
-25. Puede abrir el archivo en el explorador de archivo para escoger la ubicación de destino.
+24. Puede abrir el archivo en el explorador de archivo para escoger la ubicación de destino.
 
 ![Open window](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2025%20-%20Open%20window.png)
 
-26. Guarde su archivo HDL.
+25. Guarde su archivo HDL.
 
 ![New path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2026%20-%20New%20path.png)
 
-27. Termine el diseño del componente IP haciendo click en _Finish..._.
+26. Termine el diseño del componente IP haciendo click en _Finish..._.
 
 ![Finish](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2027%20-%20Finish.png)
 
-28. Guarde los cambios haciendo click en _Yes, Save_.
+27. Guarde los cambios haciendo click en _Yes, Save_.
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2028%20-%20Save%20changes.png)
 
-29. Una nueva ventana aparece mostrando el proceso de guardado.
+28. Una nueva ventana aparece mostrando el proceso de guardado.
 
 ![Saving](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2029%20-%20Saving.png)
