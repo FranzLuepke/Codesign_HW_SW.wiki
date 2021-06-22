@@ -20,13 +20,15 @@ SOF stand for SRAM Object File and it contains the necessary data to initialize 
 
 3. Go to _Processing_ > _Start Compilation_ to synthetize the FPGA hardware.
 
-![06_Start_Compilation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/01_SRAM_Object_File/02_Start_Compilation.png)
+![06_Start_Compilation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/01_SRAM_Object_File/03_Start_Compilation.png)
 
 4. Wait till the synthetization ends (This process may take several minutes).
 
+![04_Synthetization_Complete](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/01_SRAM_Object_File/04_Synthetization_Complete.png)
 
 5. Check that the SOF file was created.
 
+![05_SOF_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/01_SRAM_Object_File/05_SOF_File.png)
 
 ***
 
