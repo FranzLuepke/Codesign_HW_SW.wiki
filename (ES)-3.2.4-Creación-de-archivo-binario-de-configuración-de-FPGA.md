@@ -1,28 +1,5 @@
 # Hardware Synthesis
 
-# Open Quartus Project
-
-1. Open Quartus Prime Lite
-
-![01_Open_Quartus](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/01_Open_Quartus.png)
-
-2. Go to _File_ > _Open Project_.
-
-![02_Open_Project](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/02_Open_Project.png)
-
-### In the _Open Project_ window.
-3. Go to the your Quartus project path
-
-![03_Project_Path](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/03_Project_Path.png)
-
-4. Select the .qpf project file.
-
-![04_Select_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/04_Select_File.png)
-
-5. Press _Open_ button.
-
-![05_Open_File](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.4_Binary_File/SRAM_Object_File/05_Open_File.png)
-
 # Generating SRAM Object File (.sof)
 
 1. Open Quartus and Quartus Project
