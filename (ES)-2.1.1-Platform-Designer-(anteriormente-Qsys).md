@@ -20,6 +20,9 @@ Platform Designer is a tool found in Quartus that automatically creates logic in
 
 ![04_Open_qsys_file](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/04_Open_qsys_file.png)
 
+5. Cuando termine de cargar una interfaz similar debe de aparecer.
+
+![05_New_IP](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/05_New_IP.png)
 
 ***
 
