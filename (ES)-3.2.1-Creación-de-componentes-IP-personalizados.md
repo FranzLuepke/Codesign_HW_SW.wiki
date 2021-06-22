@@ -132,7 +132,7 @@ From this step on there are several ways of configuring your IP components:
 
 ![Finish](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2027%20-%20Finish.png)
 
-28. Save the changes.
+28. Save the changes by clicking on _Yes, Save_ option.
 
 ![Save changes](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2028%20-%20Save%20changes.png)
 
@@ -165,33 +165,47 @@ From this step on there are several ways of configuring your IP components:
 ![Exported](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Exported.png)
 
 
-
-![Generation completed](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Generation%20completed.png)
+36. If two components share the same address an error will appear. If no you can jum to step 39.
 
 ![Base memory error](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2036%20-%20Base%20memory%20error.png)
 
+37. Assign new address manually, or automatically by going to _System_ > _Assign Base Addresses_.
+
 ![New base address](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2037%20-%20New%20base%20address.png)
+
+38. Save the system.
 
 ![Save](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2038%20-%20Save.png)
 
+39. Then click on _Generate HDL..._ button.
+
 ![Generate HDL](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2039%20-%20Generate%20HDL.png)
+
+40. Click on _Generate HDL..._.
 
 ![Generation](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2040%20-%20Generation.png)
 
+41. A progress bar with messages will appear while generating.
+
 ![Generating](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2041%20-%20Generating.png)
 
+36. When the generation ends a message similar to the following will appear.
 
+![Generation completed](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2035%20-%20Generation%20completed.png)
+
+
+<!---
 # With a Verilog, VHDL or System Verilog existing file
 This method requires you to have a Verilog, VHDL or System Verilog file that mets the IP component signals standard.
 11. Go to the _Files_ tab.
 > IMG
 12. Choose the _Add File..._ button
 > IMG
+--->
 
 ***
 
 # Relevant Links
 * [Making Qsys Component](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/Making_Qsys_Components_15_0.pdf)
-
 
 Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
