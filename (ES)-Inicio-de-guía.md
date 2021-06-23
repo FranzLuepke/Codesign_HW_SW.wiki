@@ -13,6 +13,8 @@ Esta guía se basa en la implementación necesaria para conectar módulos de har
 
 Working...
 
+# Aplicaciones
+
 ## Aplicación de espacio de usuario
 
 Por medio del uso de mmap es posible escribir a distintas partes de la memoria para conectarse al hardware a través de memoria virtual.
