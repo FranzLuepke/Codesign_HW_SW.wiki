@@ -9,6 +9,10 @@ Esta guía se basa en la implementación necesaria para conectar módulos de har
 
 ![Hardware_software_block_diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/0_Home/Hardware_software_block_diagram.png)
 
+# Utilidades y ventajas del codiseño
+
+
+
 ## Aplicación de espacio de usuario
 
 Por medio del uso de mmap es posible escribir a distintas partes de la memoria para conectarse al hardware a través de memoria virtual.
