@@ -20,7 +20,7 @@ Linux Kernel was created in the year 1991 by a finish student named Linux Torval
 
 
 ***
-# Linux Kernel
+# Parts of Linux Kernel
 
 
 
@@ -32,8 +32,39 @@ The kernel roles are the following:
 * Device control: Mapping to physical devices.
 * Networking: Network is managed by the operating system.
 
+### Kernel modules
+A kernel module (also called a driver) is a code that can be added to the Linux Kernel at runtime. This is an important ability that extends the functionalities of the kernel while in runtime. This modules can be inserted, listed and removed when neccesary. 
+
+#### Important kernel modules commands
+
+   Inserting a kernel module
+   ```bash
+   insmod <.ko-kernel-module-file>
+   ```
+
+   Listing kernel modules
+   ```bash
+   lsmod
+   ```
+
+   Removing a kernel module
+   ```bash
+   rmmod <kernel-module-name>
+   ```
 
 ***
+
+#### Char drivers
+* [lkm/ebbchar.c](https://github.com/Shubham617/lkm/blob/master/ebbchar.c)
+
+#### Device drivers
+
+
+
+#### Platform drivers
+* [Platform Devices and Drivers](https://www.kernel.org/doc/Documentation/driver-model/platform.txt)
+* [platform_driver_register](https://egeeks.github.io/kernal/device-drivers/API-platform-driver-register.html)
+
 
 # Root File System (rootfs)
 The rootfs is...
@@ -43,25 +74,6 @@ A module runs in the kernel space and applications run in the user space.
 
 ## Kernel space
 In kernel space...
-
-### Kernel modules
-A kernel module (also called a driver) is a code that can be added to the Linux Kernel at runtime. This is an important ability that extends the functionalities of the kernel while in runtime.
-
-#### Important commands
-
-   ```bash
-   insmod <ko-kernel-module-file>
-   ```
-
-
-#### Char drivers
-* [lkm/ebbchar.c](https://github.com/Shubham617/lkm/blob/master/ebbchar.c)
-
-#### Device drivers
-
-#### Platform drivers
-* [Platform Devices and Drivers](https://www.kernel.org/doc/Documentation/driver-model/platform.txt)
-* [platform_driver_register](https://egeeks.github.io/kernal/device-drivers/API-platform-driver-register.html)
 
 
 # Additional links
