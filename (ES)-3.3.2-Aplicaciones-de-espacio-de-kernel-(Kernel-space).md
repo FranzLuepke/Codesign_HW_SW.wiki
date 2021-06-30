@@ -1,3 +1,10 @@
+# Key concepts used in this section
+For this section it is important to know the following key concepts:
+
+* [1.3 Kernel de Linux [Espacio de kernel]](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Kernel-de-Linux#espacio-de-kernel)
+* [1.3 Kernel de Linux [Módulos de kernel]](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Kernel-de-Linux#m%C3%B3dulos-de-kernel)
+
+
 To be able to communicate with the IP components created in Platform Designer from the software is necessary to know how to "speak" with them in an appropiate way, there is where drivers come to scene, the software pieces are the ones responsible for making the translations between software and hardware, for that reason these need special attention in the design process.
 
 
