@@ -141,3 +141,5 @@ En esta guía usaremos una plantilla por ser el método más rápido, fácil y q
 28. Una nueva ventana aparece mostrando el proceso de guardado.
 
 ![Saving](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/3_Methodology/3.2.1_Custom_IP/(Template)%2029%20-%20Saving.png)
+
+Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
