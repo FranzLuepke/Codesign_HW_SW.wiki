@@ -32,7 +32,7 @@ The kernel roles are the following:
 * Device control: Mapping to physical devices.
 * Networking: Network is managed by the operating system.
 
-### Kernel modules
+### Módulos de kernel
 A kernel module (also called a driver) is a code that can be added to the Linux Kernel at runtime. This is an important ability that extends the functionalities of the kernel while in runtime. This modules can be inserted, listed and removed when neccesary. 
 
 #### Important kernel modules commands
