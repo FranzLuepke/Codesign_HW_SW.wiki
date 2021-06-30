@@ -1,3 +1,4 @@
+
 Is the system of memory allocation used to run applications.
 
 # Understanding user space
