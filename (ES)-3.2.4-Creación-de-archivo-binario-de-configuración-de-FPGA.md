@@ -89,3 +89,5 @@ SOF (en inglés "SRAM Object File") contiene los datos necesarios para inicializ
 
 # Links de importancia
 * [Compiling Hardware Design](https://rocketboards.org/foswiki/Documentation/GSRDCompileHardwareDesign)
+
+Return to [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
