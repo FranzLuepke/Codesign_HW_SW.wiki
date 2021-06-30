@@ -1,5 +1,9 @@
+# Key concepts used in this section
 
-[User space](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Kernel-de-Linux#user-space)
+For this section it is important to know the following key concepts:
+
+* [User space](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-1.3-Kernel-de-Linux#user-space)
+
 
 Is the system of memory allocation used to run applications.
 
