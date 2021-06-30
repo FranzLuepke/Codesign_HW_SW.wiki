@@ -184,3 +184,50 @@ if(result < 0)
 close(devmem_fd);
 exit(EXIT_SUCCESS);
 ```
+
+## Complete code
+
+```C
+#include <stdio.h>
+#include <fcntl.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <error.h>
+#include <stdint.h>
+#include <sys/mman.h>
+// Lightweight bridge memory base address and span
+#define HPS_TO_FPGA_LW_BASE 0xFF200000
+#define HPS_TO_FPGA_LW_SPAN 0x0020000
+int main(int argc, char ** argv)
+{
+	int custom_component_0_value = 0;
+	// Open memory device
+	devmem_fd = open("/dev/mem", O_RDWR | O_SYNC);
+	if(devmem_fd < 0)
+	{
+		perror("devmem open");
+		exit(EXIT_FAILURE);
+	}
+	// Map lightweight bridge memory
+	lw_bridge_map = (uint32_t*)mmap(NULL, HPS_TO_FPGA_LW_SPAN, PROT_READ|PROT_WRITE, MAP_SHARED, devmem_fd, HPS_TO_FPGA_LW_BASE); 
+	if(lw_bridge_map == MAP_FAILED) 
+	{ 
+		perror("devmem mmap"); 
+		close(devmem_fd); 
+		exit(EXIT_FAILURE); 
+	}
+	// Map component. Lightweight bridge + Component offset
+	custom_component_map = (uint32_t*)(lw_bridge_map + CUSTOM_COMPONENT_0_BASE);
+	custom_component_0_value = (int) custom_component_map[0];
+	*custom_component_map = 0xFF;
+	result = munmap(lw_bridge_map, HPS_TO_FPGA_LW_SPAN); 
+	if(result < 0)
+	{
+		perror("devmem munmap");
+		close(devmem_fd);
+		exit(EXIT_FAILURE);
+	}
+	close(devmem_fd);
+	exit(EXIT_SUCCESS);
+}
+```
