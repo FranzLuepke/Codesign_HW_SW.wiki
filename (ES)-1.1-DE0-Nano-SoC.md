@@ -8,7 +8,7 @@ La tarjeta DE0-Nano-SoC se basa en el núcleo centra Cyclone V, que es un dispos
 
 ## DE0-Nano-SoC Block Diagram
 
-The **DE0-Nano-SoC Development Kit** has several devices besides the Cyclone V devices, these are presented in the following block diagram. It is clearly shown which devices are connected to the FPGA and which ones to the HPS. Among these, memories, IO ports, ADC and an accelerometer are very important ones.
+El ** kit de desarrollo DE0-Nano-SoC** tiene gran cantidad de dispositivos además del integrado Cyclone V, estos se presentan en el siguiente diagrama de bloques. Que muestra claramente cuales dispositivos están conectados a la FPGA y cuales al HPS. Dentro de estos, resaltan espacialmente las memorias, puerto de entrada y salida, ADC y un acelerómetro.
 
 ![Block Diagram](https://github.com/FranzLuepke/Codesign_HW_SW/blob/main/imgs/1_Key_Concepts/1.1_DE0_Nano_SoC/Diagrama%20de%20bloques%20-%20DE0%20Nano%20SoC%20.png)
 
