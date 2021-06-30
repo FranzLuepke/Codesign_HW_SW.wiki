@@ -20,17 +20,39 @@ Linux Kernel was created in the year 1991 by a finish student named Linux Torval
 
 
 ***
+# Linux Kernel
+
+
+
+The kernel roles are the following:
+
+* Process management: The kernel creates and destroys processes.
+* Memory management: Kernel builds virtual memory on top of all of the processes.
+* Filesystems: Kernel builds a structured filesystem for unstructured hardware, this ends up in file abstraction which is  used in whole system.
+* Device control: Mapping to physical devices.
+* Networking: Network is managed by the operating system.
+
+
+***
 
 # Root File System (rootfs)
 The rootfs is...
 
 # Kernel space and User space
-A module runs in the kernel space and applications run in the user space.
+A module runs in the kernel space and applications run in the user space. 
 
 ## Kernel space
 In kernel space...
-### Drivers and Kernel modules
-A kernel module is...
+
+### Kernel modules
+A kernel module (also called a driver) is a code that can be added to the Linux Kernel at runtime. This is an important ability that extends the functionalities of the kernel while in runtime.
+
+#### Important commands
+
+   ```bash
+   insmod <ko-kernel-module-file>
+   ```
+
 
 #### Char drivers
 * [lkm/ebbchar.c](https://github.com/Shubham617/lkm/blob/master/ebbchar.c)
