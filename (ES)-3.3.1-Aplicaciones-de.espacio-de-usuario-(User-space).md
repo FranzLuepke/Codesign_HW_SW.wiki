@@ -218,8 +218,11 @@ int main(int argc, char ** argv)
 	}
 	// Map component. Lightweight bridge + Component offset
 	custom_component_map = (uint32_t*)(lw_bridge_map + CUSTOM_COMPONENT_0_BASE);
+	// Read from custom component
 	custom_component_0_value = (int) custom_component_map[0];
+	// Write to custom component
 	*custom_component_map = 0xFF;
+	// Unmap lightweight bridge memory
 	result = munmap(lw_bridge_map, HPS_TO_FPGA_LW_SPAN); 
 	if(result < 0)
 	{
@@ -227,6 +230,7 @@ int main(int argc, char ** argv)
 		close(devmem_fd);
 		exit(EXIT_FAILURE);
 	}
+	// Close and exit
 	close(devmem_fd);
 	exit(EXIT_SUCCESS);
 }
