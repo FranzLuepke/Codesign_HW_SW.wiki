@@ -66,8 +66,4 @@ always @(posedge clock_clk, posedge reset_reset)
 	end
 ```
 
-```verilog
-```
-
-
 Regresar a [3.2 Configuración de hardware y sintetización](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(ES)-3.2-Configuración-de-hardware-y-sintetización)
