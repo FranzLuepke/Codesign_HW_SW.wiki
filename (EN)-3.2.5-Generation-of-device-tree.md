@@ -35,3 +35,5 @@
 
 # Relevant Links
 * [Generating the Device Tree](https://rocketboards.org/foswiki/Documentation/AVGSRDDeviceTreeGenerator)
+
+Return to [3.2 Hardware Configuration and Synthetization](https://github.com/FranzLuepke/Codesign_HW_SW/wiki/(EN)-3.2-Hardware-Configuration-and-Synthetization)
