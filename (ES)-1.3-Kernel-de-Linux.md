@@ -75,7 +75,7 @@ A module runs in the kernel space and applications run in the user space.
 ## Kernel space
 In kernel space...
 
-## User space
+## Espacio de usuario
 
 In user space...
 
