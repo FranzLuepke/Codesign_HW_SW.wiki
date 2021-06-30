@@ -13,6 +13,13 @@ To be able to communicate with the IP components created in Platform Designer fr
 
 # Kernel space app creation
 
+When creating a driver (kernel module) many important rules must be followed. This process differs from the creation of apps in the user space. Creating a bad kernel file can result in system corruption, in most of the cases a problem in kernel requires that the system has to be reseted when executing.
+
+The following are the files that must be created to cross compilate a kernel module
+* Makefile
+* Kbuild
+* Driver code (C file)
+
 ## Makefile
 
 ```Makefile
