@@ -72,7 +72,7 @@ The rootfs is...
 # Kernel space and User space
 A module runs in the kernel space and applications run in the user space. 
 
-## Kernel space
+## Espacio de kernel
 In kernel space...
 
 ## Espacio de usuario
