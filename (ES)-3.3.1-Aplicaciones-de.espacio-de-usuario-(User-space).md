@@ -110,7 +110,7 @@ To make a user space application that interacts with an IP component the followi
 #include <sys/mman.h>
 ```
 
-2. Define Lighweight bridge memory base address and span
+2. Define Lightweight bridge memory base address and span
 
 ```C
 #define HPS_TO_FPGA_LW_BASE 0xFF200000
