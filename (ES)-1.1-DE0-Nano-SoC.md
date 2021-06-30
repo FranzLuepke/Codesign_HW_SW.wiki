@@ -37,9 +37,8 @@ In this Wiki, DE0-Nano-SoC FPGA device will be used, which comes with the follow
 
 # Hard Processor System (HPS)
 
+The HPS portion of the Cyclone V IC is made up by MicroProcessor Unit (MPU), flash memory controllers, SDRAM L3 Interconnect, on-chip memories, peripherals (support and interface), debug capabilities, and Phase-Locked Loops (PLLs). In the case of the DE0-Nano-SoC, the MPU is an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices. This MPU supports supports symmetric and asymmetrica multiprocessing (SMP and AMP).
 
-
-The HPS has an ARM Cortex A9 dual-core processor, featuring two 32-bit CPUs and I/O peripherals accessible from the processor as memory mapped devices.
 
 ## Hardware
 
@@ -58,6 +57,8 @@ In this Wiki, DE0-Nano-SoC HPS device will be used, which comes with the followi
 ***
 
 # DE0-Nano-SoC Development Kit Software Resources
+
+This kit comes with a CD-ROM with basic tools for starting. From this tools the Golden Hardware Reference System (GHRD) will be used. As it a basic system that already has the connections between the FPGA and the HPS in hardware description language. These resources can be found in the following pages.
 
 * [Resources - DE0-Nano-SoC Kit/Atlas-SoC Kit](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=941&PartNo=4)
 * [DE0-Nano-SoC - CD-ROM Downloads](http://download.terasic.com/downloads/cd-rom/de0-nano-soc/)
