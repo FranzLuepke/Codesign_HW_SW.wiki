@@ -11,7 +11,8 @@ Esta guía se basa en la implementación necesaria para conectar módulos de har
 
 # Utilidades y ventajas del codiseño
 
-Working...
+  * Aplicaciones que requieren gran cantidad de procesamiento o tareas en paraelelo.
+  * Diseños implementados en FPGA que requieran de un medio efectivo y veloz de comunicación de los módulos de hardware con software adicional. Especialmente basado en redes TCP/IP.
 
 # Aplicaciones
 
